@@ -36,6 +36,7 @@ cd protege-server/
 git checkout -b metaproject-integration origin/metaproject-integration
 
 mvn clean install -DskipTests=true
+````
 
 ### Protege Client
 
