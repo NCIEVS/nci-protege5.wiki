@@ -6,3 +6,5 @@ A place to keep notes on various project topics:
 
  * [[modeler input]]
 
+ * [[metaproject gui]]
+
