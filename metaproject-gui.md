@@ -29,7 +29,7 @@ mvn clean install
 ````
 cd ../
 
-git clone https://github.com/protegeproject/protege-server.git
+git clone https://github.com/bdionne/protege-server.git
 
 cd protege-server/
 
@@ -43,19 +43,24 @@ mvn clean install -DskipTests=true
 ````
 cd ..
 
-git clone https://github.com/protegeproject/protege-client.git
+git clone https://github.com/bdionne/protege-client.git
 
 cd protege-client/
 
-git checkout -b metaproject-integration origin/metaproject-integration
+git checkout -b nci-metaproject-integration-edittab origin/nci-metaproject-integration-edittab
 
 mvn clean install
 ````
 
-Now the server jar is needed by the protege client, so copy it to the
+Now the client/server jars are needed by the protege client, so copy them to the
 bundles:
 
 ````
+cp target/protege-client-3.0.0-SNAPSHOT.jar
+../protege/protege-desktop/target/protege-5.0.0-beta-22-SNAPSHOT-platform-independent/Protege-5.0.0-beta-22-SNAPSHOT/bundles
+
+cd ../protege-server
+
 cp target/protege-server-3.0.0-SNAPSHOT.jar
 ../protege/protege-desktop/target/protege-5.0.0-beta-22-SNAPSHOT-platform-independent/Protege-5.0.0-beta-22-SNAPSHOT/bundles
 
