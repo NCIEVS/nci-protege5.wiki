@@ -24,6 +24,17 @@ mvn clean install
 
 ````
 
+### Metaproject
+
+````
+cd ..
+
+git clone https://github.com/bdionne/metaproject.git
+
+mvn clean install
+
+````
+
 ### Protege Server
 
 ````
@@ -51,6 +62,8 @@ git checkout -b nci-metaproject-integration-edittab origin/nci-metaproject-integ
 
 mvn clean install
 ````
+
+
 
 Now the client/server jars are needed by the protege client, so copy them to the
 bundles:
