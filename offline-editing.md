@@ -2,7 +2,7 @@ This is a complex feature request that encompasses a few major enhancements to t
 
  * persistence of local histories
 
- * maintainance of snapshots
+ * maintenance of snapshots
 
  * synchronization with server
 
