@@ -1,18 +1,29 @@
 ** Simple Annotation Property
 
-|entity|operation|prop-id|value|value|
-|--
-|C123|new|P34|Now is the time|
-|C456|modify|P34|Now is the time|For all good women|
-|C567|delete|P52|foo|
-|C123|del-all|P34|
+| entity | operation | prop-id | value           | value              |
+|--------+-----------+---------+-----------------+--------------------|
+| C123   | new       | P34     | Now is the time |                    |
+| C456   | modify    | P34     | Now is the time | For all good women |
+| C567   | delete    | P52     | foo             |                    |
+| C123   | del-all   | P34     |                 |                    |
 
 ** Complex Annotation Property
 
-|entity|operation|prop-id|value|ann-id|value|ann-id|value|prop-id|value|ann-id|value|ann-id|value
-|C123|new|P56|foo bar|P101|NCI|P102|PT|P103|FDA
-|C456|modify|P56|foo bar|P101|NCI|P102|PT|P103|FDA|P56|foo baz|P101|NCI|P102|PT|P103|FDA
-|C789|delete|P56|foo baz|P101|NCI|P102|PT|P103|FDA
+| entity | operation | prop-id | value   | ann-id | value | ann-id | value | prop-id | value | ann-id | value   | ann-id | value |      |    |      |     |
+|--------+-----------+---------+---------+--------+-------+--------+-------+---------+-------+--------+---------+--------+-------+------+----+------+-----|
+| C123   | new       | P56     | foo bar | P101   | NCI   | P102   | PT    | P103    | FDA   |        |         |        |       |      |    |      |     |
+| C456   | modify    | P56     | foo bar | P101   | NCI   | P102   | PT    | P103    | FDA   | P56    | foo baz | P101   | NCI   | P102 | PT | P103 | FDA |
+| C789   | delete    | P56     | foo baz | P101   | NCI   | P102   | PT    | P103    | FDA   |        |         |        |       |      |    |      |     |
 
 Note that for modify, one can tell where the old value ends and new begins as the property id occurs again, .eg. `P56` above.
+
+** Parents
+
+| entity | operation | id   | id   |
+|--------+-----------+------+------|
+| C123   | new       | C789 |      |
+| C456   | modify    | C998 | C999 |
+| C789   | delete    | C996 |      | 
+
+** Roles  
 
