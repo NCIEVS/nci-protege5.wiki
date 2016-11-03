@@ -9,11 +9,11 @@
 
 ** Complex Annotation Property
 
-| entity | operation | prop-id | value   | ann-id | value | ann-id | value | prop-id | value | ann-id | value   | ann-id | value |      |    |      |     |
-|--------+-----------+---------+---------+--------+-------+--------+-------+---------+-------+--------+---------+--------+-------+------+----+------+-----|
-| C123   | new       | P56     | foo bar | P101   | NCI   | P102   | PT    | P103    | FDA   |        |         |        |       |      |    |      |     |
-| C456   | modify    | P56     | foo bar | P101   | NCI   | P102   | PT    | P103    | FDA   | P56    | foo baz | P101   | NCI   | P102 | PT | P103 | FDA |
-| C789   | delete    | P56     | foo baz | P101   | NCI   | P102   | PT    | P103    | FDA   |        |         |        |       |      |    |      |     |
+| entity | operation | prop-id | value   | ann-id | value | ann-id | value | ann-id | value | prop-id | value   | ann-id | value |      |    |      |     |
+|--------+-----------+---------+---------+--------+-------+--------+-------+--------+-------+--------+---------+--------+-------+------+----+------+-----|
+| C123   | new       | P56     | foo bar | P101   | NCI   | P102   | PT    | P103   | FDA   |        |         |        |       |      |    |      |     |
+| C456   | modify    | P56     | foo bar | P101   | NCI   | P102   | PT    | P103   | FDA   | P56    | foo baz | P101   | NCI   | P102 | PT | P103 | FDA |
+| C789   | delete    | P56     | foo baz | P101   | NCI   | P102   | PT    | P103   | FDA   |        |         |        |       |      |    |      |     |
 
 Note that for modify, one can tell where the old value ends and new begins as the property id occurs again, .eg. `P56` above.
 
