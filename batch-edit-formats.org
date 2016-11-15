@@ -27,9 +27,10 @@ Note that for modify, one can tell where the old value ends and new begins as th
 
 ** Roles
 
-| entity | operation | id  | mod  | fill-id | type | id  | mod  | fill-id | type |
-|--------+-----------+-----+------+---------+------+-----+------+---------+------|
-| C123   | new       | P56 | some | C876    | P    |     |      |         |      |
-| C456   | modify    | P56 | all  | C889    | P    | P56 | some | C889    | D    |
-| C567   | delete    | P67 | some | C776    | D    |     |      |         |      |
+| entity | operation | id  | mod  | fill-id | type | mod  | fill-id | type |
+|--------+-----------+-----+------+---------+------+------+---------+------|
+| C123   | new       | P56 | some | C876    | P    |      |         |      |
+| C456   | modify    | P56 | all  | C889    | P    | some | C889    | D    |
+| C567   | delete    | P67 | some | C776    | D    |      |         |      |
+
 
