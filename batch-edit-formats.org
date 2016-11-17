@@ -19,11 +19,11 @@ Note that for modify, one can tell where the old value ends and new begins as th
 
 ** Parents
 
-| entity | operation | id   | id   |
-|--------+-----------+------+------|
-| C123   | new       | C789 |      |
-| C456   | modify    | C998 | C999 |
-| C789   | delete    | C996 |      | 
+| entity | operation | id   | type | id   | type |
+|--------+-----------+------+------+------+------|
+| C123   | new       | C789 | P    |      |      |
+| C456   | modify    | C998 | P    | C998 | D    |
+| C789   | delete    | C996 | D    |      |      |
 
 ** Roles
 
