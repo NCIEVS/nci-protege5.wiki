@@ -3,6 +3,7 @@
 A place to keep notes on various project topics:
 
  * [[offline editing]]
+ * [[metaproject-configuration-key-value-pairs]]
 
 
 Older pages not currently relevant
