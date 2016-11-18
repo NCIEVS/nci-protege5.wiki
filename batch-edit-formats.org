@@ -1,6 +1,6 @@
 ** Simple Annotation Property
 
-| entity | operation | prop-id | value           | value              |
+| entity-id | operation | prop-id | value           | value              |
 |--------+-----------+---------+-----------------+--------------------|
 | C123   | new       | P34     | Now is the time |                    |
 | C456   | modify    | P34     | Now is the time | For all good women |
@@ -9,7 +9,7 @@
 
 ** Complex Annotation Property
 
-| entity | operation | prop-id | value   | ann-id | value | ann-id | value | ann-id | value | prop-id | value   | ann-id | value |      |    |      |     |
+| entity-id | operation | prop-id | value   | ann-id | value | ann-id | value | ann-id | value | prop-id | value   | ann-id | value |      |    |      |     |
 |--------+-----------+---------+---------+--------+-------+--------+-------+--------+-------+--------+---------+--------+-------+------+----+------+-----|
 | C123   | new       | P56     | foo bar | P101   | NCI   | P102   | PT    | P103   | FDA   |        |         |        |       |      |    |      |     |
 | C456   | modify    | P56     | foo bar | P101   | NCI   | P102   | PT    | P103   | FDA   | P56    | foo baz | P101   | NCI   | P102 | PT | P103 | FDA |
@@ -19,7 +19,7 @@ Note that for modify, one can tell where the old value ends and new begins as th
 
 ** Parents
 
-| entity | operation | id   | type | id   | type |
+| entity-id | operation | id   | type | id   | type |
 |--------+-----------+------+------+------+------|
 | C123   | new       | C789 | P    |      |      |
 | C456   | modify    | C998 | P    | C998 | D    |
@@ -27,7 +27,7 @@ Note that for modify, one can tell where the old value ends and new begins as th
 
 ** Roles
 
-| entity | operation | id  | mod  | fill-id | type | mod  | fill-id | type |
+| entity-id | operation | id  | mod  | fill-id | type | mod  | fill-id | type |
 |--------+-----------+-----+------+---------+------+------+---------+------|
 | C123   | new       | P56 | some | C876    | P    |      |         |      |
 | C456   | modify    | P56 | all  | C889    | P    | some | C889    | D    |
