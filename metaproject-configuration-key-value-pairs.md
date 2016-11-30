@@ -11,9 +11,9 @@ key-value pairs needed to configure server
 - codegen_suffix - can be null if no suffixes are used
 - codegen_file - file keeping track of code numeric values
 - authenticate - full name of java class performing authentication, values are:
--- org.protege.editor.owl.server.security.DefaultLoginService, for authentication by protege server
--- , for authentication by an LDAP server
+ - org.protege.editor.owl.server.security.DefaultLoginService, for authentication by protege server
+ - , for authentication by an LDAP server
 - ldap_dn_suffix - ldap distinguished name string following the username
--- ",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV" in the case of NIH AD/LDAP
+ - ",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV" in the case of NIH AD/LDAP
 - evshistory_file - file where the evs_history is recorded
 - codegen_prefix - the prefix used by the vocabulary's code; can be null
