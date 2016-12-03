@@ -5,11 +5,11 @@ Here is a listing of the various fields indexed for searches with the various qu
 (editing in progress)
 
 - contains
- -- all fields
+ - all fields
 - starts with - token
- -- all fields
+ - all fields
 - starts with - string
- -- rdfs:label, preferred_name, full_syn/NCI/PT
+ - rdfs:label, preferred_name, full_syn/NCI/PT
 - ends with
  -- all fields
 - exact match - token
