@@ -1,23 +1,23 @@
-Rules for Editing
+-Rules for Editing
 
-    Each concept must have one and only one NCI/PT Full-Syn
-    Each concept must have one and only one Preferred_Name
-    HD, AQ and PT are equivalent Full-Syn term types. (i.e. an NCI/AQ can take the place of an NCI/PT)
-    NCI/PT value must match the Preferred_Name
-    Properties cannot be duplicated within a concept
-    Roles cannot be duplicated within a concept
-    Role groups cannot be duplicated within a concept
-    Superclasses cannot be duplicated within a concept
-    The last superclass of a concept cannot be deleted
-    Cannot create a restriction pointed at a retired, pre-retired, or pre-merged class
-    If concept has Def_Curator property present, only authorized users can create, modify or delete the DEFINITION
-    If concept has Def_Curator property present, only authorized users can modify or delete the Def_Curator
-    Def_Curators must exist in a configuration file. No "dummy" Def_Curators
-    Each DEFINITION must have 1 review date, 1 review name, 0 or 1 attributes, and no source
-    Only single spaces allowed in a DEFINITION unless preceeded by !, ? or .
-    No leading or trailing spaces allowed in properties
-    Only single spaces allowed between tokens in properties (except for DEFINITION)
-    Properties cannot include the characters :,!,? or @ (except for DEFINITION which allows ! and ?)
+ - Each concept must have one and only one NCI/PT Full-Syn
+ - Each concept must have one and only one Preferred_Name
+ - HD, AQ and PT are equivalent Full-Syn term types. (i.e. an NCI/AQ can take the place of an NCI/PT)
+ - NCI/PT value must match the Preferred_Name
+ - Properties cannot be duplicated within a concept
+ - Roles cannot be duplicated within a concept
+ - Role groups cannot be duplicated within a concept
+ - Superclasses cannot be duplicated within a concept
+ - The last superclass of a concept cannot be deleted
+ - Cannot create a restriction pointed at a retired, pre-retired, or pre-merged class
+ - If concept has Def_Curator property present, only authorized users can create, modify or delete the DEFINITION
+ - If concept has Def_Curator property present, only authorized users can modify or delete the Def_Curator
+ - Def_Curators must exist in a configuration file. No "dummy" Def_Curators
+ - Each DEFINITION must have 1 review date, 1 review name, 0 or 1 attributes, and no source
+ - Only single spaces allowed in a DEFINITION unless preceeded by !, ? or .
+ - No leading or trailing spaces allowed in properties
+ - Only single spaces allowed between tokens in properties (except for DEFINITION)
+ - Properties cannot include the characters :,!,? or @ (except for DEFINITION which allows ! and ?)
 
 Retire
 
