@@ -13,8 +13,8 @@ The fields in concept_history are conceptcode|editaction|editdate|referencecode.
  - referencecode is the identifier for a concept affected by or influencing the action, as detailed below
 
 The record will normally just be a single line and will look like this:
-> C#####|create|dd-mon-yy|(null) or
-> C#####|modify|dd-mon-yy|(null)
+    C#####|create|dd-mon-yy|(null) or
+    C#####|modify|dd-mon-yy|(null)
 
 Special Edits
 
