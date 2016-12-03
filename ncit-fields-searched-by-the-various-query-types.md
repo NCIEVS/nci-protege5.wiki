@@ -5,21 +5,25 @@ Here is a listing of the various fields indexed for searches with the various qu
 (editing in progress)
 
 - contains
- - all fields
+ - all annotation properties
 - starts with - token
- - all fields
+ - all annotation properties
 - starts with - string
  - rdfs:label, preferred_name, full_syn/NCI/PT
 - ends with
- -- all fields
+ - all annotation properties
 - exact match - token
- -- all fields
+ - all annotation properties
 - exact match - string
- -- rdfs:label, preferred_name, full_syn/NCI/PT
+ - rdfs:label, preferred_name, full_syn/NCI/PT
 - property value absent
+ - all annotation properties
 - property value present
+ - all annotation properties
 - property restriction absent
+ - all roles (property restrictions on classes)
 - property restriction present
+ - all roles (property restrictions on classes)
 
 
 
