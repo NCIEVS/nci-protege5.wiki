@@ -19,23 +19,23 @@
  - Only single spaces allowed between tokens in properties (except for DEFINITION)
  - Properties cannot include the characters :,!,? or @ (except for DEFINITION which allows ! and ?)
 
-Retire
+- Retire
 
-    Pre-retired concepts are retired under the preretired_concepts bin
-    Pre-retire process forces dependent classes to be fixed (children retreed, incoming roles re-pointed)
-    Pre-retire concept must have and Editor_Note added explaining the retirement
-    Only the lead editor may do the final retire on a concept
-    Only the lead editor may edit retired concepts
-    Roles in the retiring concept converted to annotation properties called OLD_ROLE
-    Retiring concept deprecated using owl:deprecatedClass
+ - Pre-retired concepts are retired under the preretired_concepts bin
+ - Pre-retire process forces dependent classes to be fixed (children retreed, incoming roles re-pointed)
+ - Pre-retire concept must have and Editor_Note added explaining the retirement
+ - Only the lead editor may do the final retire on a concept
+ - Only the lead editor may edit retired concepts
+ - Roles in the retiring concept converted to annotation properties called OLD_ROLE
+ - Retiring concept deprecated using owl:deprecatedClass
 
-Merge
+- Merge
 
-    Pre-merge retiring concepts are double-treed under premerged_concepts bin
-    Pre-merge identifying properties (Merge_From, Merge_To) are added to the surviving and retiring concepts
-    Pre-merge retiring concept must have an Editor_Note added explaining the merge
-    Only the lead editor may do the final merge on a concept
-    Non-redundant roles and properties of the retiring concept are added to the surviving concept
-    Non-redundant incoming roles pointed at the retiring concept are re-pointed at the surviving concept
-    Roles in the retiring concept converted to annotation properties called OLD_ROLE
-    Retiring concept deprecated using owl:deprecatedClass
+ - Pre-merge retiring concepts are double-treed under premerged_concepts bin
+ - Pre-merge identifying properties (Merge_From, Merge_To) are added to the surviving and retiring concepts
+ - Pre-merge retiring concept must have an Editor_Note added explaining the merge
+ - Only the lead editor may do the final merge on a concept
+ - Non-redundant roles and properties of the retiring concept are added to the surviving concept
+ - Non-redundant incoming roles pointed at the retiring concept are re-pointed at the surviving concept
+ - Roles in the retiring concept converted to annotation properties called OLD_ROLE
+ - Retiring concept deprecated using owl:deprecatedClass
