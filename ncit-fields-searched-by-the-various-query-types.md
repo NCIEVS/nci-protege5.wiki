@@ -2,8 +2,6 @@ Not all fields are searched by the various query types.  For instance, it is not
 
 Here is a listing of the various fields indexed for searches with the various query types.
 
-(editing in progress)
-
 - contains
  - all annotation properties
 - starts with - token
