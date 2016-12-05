@@ -6,10 +6,16 @@
     <td>Active Ontology</td> <td>read</td> <td>write</td>
   </tr>
   <tr>
+    <td>Entities</td> <td>read</td> <td>write</td>
+  </tr>
+  <tr>
+    <td>Classes</td> <td>tbd</td> <td>tbd</td>
+  </tr>
+  <tr>
     <td>Object Properties</td> <td>read</td> <td>write</td>
   </tr>
   <tr>
-    <td>Entities</td> <td>read</td> <td>write</td>
+    <td>Data Properties</td> <td>tbd</td> <td>tbd</td>
   </tr>
   <tr>
     <td>Annotation Properties</td> <td>read</td> <td>write</td>
