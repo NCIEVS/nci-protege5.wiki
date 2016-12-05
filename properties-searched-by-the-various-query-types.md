@@ -2,25 +2,25 @@ Not all fields are searched by the various query types.  For instance, it is not
 
 Here is a listing of the various fields indexed for searches with the various query types.
 
-- contains
+- ``contains``
  - all annotation properties
-- starts with - token
+- ``starts with - token``
  - all annotation properties
-- starts with - string
+- ``starts with - string``
  - rdfs:label, preferred_name, full_syn/NCI/PT
-- ends with
+- ``ends with``
  - all annotation properties
-- exact match - token
+- ``exact match - token``
  - all annotation properties
-- exact match - string
+- ``exact match - string``
  - rdfs:label, preferred_name, full_syn/NCI/PT
-- property value absent
+- ``property value absent``
  - all annotation properties
-- property value present
+- ``property value present``
  - all annotation properties
-- property restriction absent
+- ``property restriction absent``
  - all roles (property restrictions on classes)
-- property restriction present
+- ``property restriction present``
  - all roles (property restrictions on classes)
 
 
