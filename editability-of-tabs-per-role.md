@@ -9,7 +9,7 @@
   <tr>   <td>Individuals by class</td> <td> </td><td>R</td> <td>RW</td>  </tr>
   <tr>   <td>Revision History</td> <td> </td><td>R</td> <td>RW</td>  </tr>
   <tr>   <td>Lucene Search Tab</td> <td>R</td><td>write</td> <td>RW</td>  </tr>
-  <tr>   <td>R</td><td>NCI Edit Tab</td> <td>R</td><td>RW</td> <td>RW</td>  </tr>
+  <tr>   <td>NCI Edit Tab</td> <td>R</td><td>RW</td> <td>RW</td>  </tr>
   <tr>   <td>Server Administration</td> <td> </td> <td> </td> <td>RW</td>  </tr>
 
 </table> 
