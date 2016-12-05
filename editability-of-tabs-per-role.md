@@ -1,12 +1,18 @@
-  |window's tab|guest|workflow modeler|workflow manager|administrator|sysadmin|
-  |Active Ontology| |R|RW|
-  |Entities| |R|RW|
-  |Classes| |tbd|tbd|
-  |Object Properties| |R|RW|
-  |Data Properties| |tbd|tbd|
-  |Annotation Properties| |R|RW|
-  |Individuals by class| |R|RW|
-  |Revision History| |R|RW|
-  |Lucene Search Tab|R|write|RW|
-  |NCI Edit Tab|R|RW|RW|
-  |Server Administration| | |RW|
+<table>
+
+
+
+  <tr>   <th>window's tab</th> <th>guest</th> <th>workflow modeler</th> <th>workflow manager</th> <th>administrator</th> <th>sysadmin</th> </tr>
+  <tr>   <td>Active Ontology</td> <td> </td><td>R</td> <td>RW</td> </tr>
+  <tr>   <td>Entities</td> <td> </td><td>R</td> <td>RW</td> </tr>
+  <tr>   <td>Classes</td> <td> </td><td>tbd</td> <td>tbd</td> </tr>
+  <tr>   <td>Object Properties</td> <td> </td><td>R</td> <td>RW</td> </tr>
+  <tr>   <td>Data Properties</td> <td> </td><td>tbd</td> <td>tbd</td>   </tr>
+  <tr>   <td>Annotation Properties</td> <td> </td><td>R</td> <td>RW</td>  </tr>
+  <tr>   <td>Individuals by class</td> <td> </td><td>R</td> <td>RW</td>  </tr>
+  <tr>   <td>Revision History</td> <td> </td><td>R</td> <td>RW</td>  </tr>
+  <tr>   <td>Lucene Search Tab</td> <td>R</td><td>write</td> <td>RW</td>  </tr>
+  <tr>   <td>NCI Edit Tab</td> <td>R</td><td>RW</td> <td>RW</td>  </tr>
+  <tr>   <td>Server Administration</td> <td> </td> <td> </td> <td>RW</td>  </tr>
+
+</table>
