@@ -1,10 +1,25 @@
 ** Simple Annotation Property
+Format
 
 | entity-id | operation | prop-id | value           | value              |
 |--------+-----------+---------+-----------------+--------------------|
 | C123   | new       | P34     | Now is the time |                    |
 | C456   | modify    | P34     | Now is the time | For all good women |
 | C567   | delete    | P52     | foo             |                    |
+
+Example "by code"
+
+|--------+-----------+---------+-----------------+--------------------|
+| C123   | new       | P34     | Now is the time |                    |
+| C456   | modify    | P34     | Now is the time | For all good women |
+| C567   | delete    | P52     | foo             |                    |
+
+Example "by name"
+
+|--------+-----------+---------+-----------------+--------------------|
+| Gene   | new       | Editor_Note     | Now is the time |                    |
+| Gene   | modify    | Editor_Note     | Now is the time | For all good women |
+| Gene   | delete    | Editor_Note     | Now is the time             |                    |
 
 
 ** Complex Annotation Property
