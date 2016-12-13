@@ -11,7 +11,7 @@
   <tr>   <td>Annotation Properties</td> <td> </td><td>R</td> <td>RW</td>  <td> </td>  <td> </td>  </tr>
   <tr>   <td>Individuals by class</td> <td> </td><td>R</td> <td>RW</td>  <td> </td>  <td> </td>  </tr>
   <tr>   <td>Revision History</td> <td> </td><td>R</td> <td>RW</td>  <td> </td>   <td> </td> </tr>
-  <tr>   <td>Lucene Search Tab</td> <td>R</td><td>RW</td> <td>RW</td>  <td> </td>  <td> </td>  </tr>
+  <tr>   <td>Lucene Search Tab</td> <td>RW</td><td>RW</td> <td>RW</td>  <td> </td>  <td> </td>  </tr>
   <tr>   <td>NCI Edit Tab</td> <td>R</td><td>RW</td> <td>RW</td>  <td> </td>  <td> </td>  </tr>
   <tr>   <td>Server Administration</td> <td> </td> <td> </td> <td>RW (partial metaproject)</td>  <td>RW(server)</td> <td>RW (full metaproject)</td></tr>
 
