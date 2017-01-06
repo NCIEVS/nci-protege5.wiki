@@ -1,0 +1,1 @@
+Placeholder to add ideas, drafty or fleshed-out, for future tools or functionalities.
