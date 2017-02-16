@@ -1,6 +1,6 @@
 ##Placeholder for existing requirements that still need to be met
 
-**Increased Granularity of Access Control**
+**1. Increased Granularity of Access Control**
  * at the level of properties in a concept
  * at the level of concepts
  * at the level of a branch
