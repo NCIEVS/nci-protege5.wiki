@@ -2,7 +2,7 @@ metaproject key-value pairs needed to configure project
 - ``fully_qualified_syn`` - identifies the property containing a fully qualified term; the value is the property's IRI
 - ``default`` - applied to the datatype declaration; the value is taken from the enumerated values
 - ``required`` - applied to the property declaration; the value is the boolean true
-- ``retired_concepts_root`` - the root concept of the retirement bin, if it's not the same as the retirement bin
+- ``retired_concepts_root`` - the root concept of the retirement bin, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.
 
 key-value pairs needed to configure server
 - ``ldap_dn_prefix`` - ldap distinguished name string preceeding the username
