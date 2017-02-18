@@ -4,7 +4,7 @@
  - NCIt:  add labels to ``rdfs:label`` and ``rdfs:comment``.
 - the ``rdfs:range`` in an annotation property will be respected in the annotation of a class, except in the case of ``xsd:anyURI`` (bullet below).  Most every annotation property declaration is left with the ``rdfs:range`` unspecified (i.e untyped literals)
  - NCIt:  ``xsd:anyURI`` is used to denote properties used for "associations", they must be specified in the ``rdfs:range``; however, in annotations on a class, the ``xsd:anyURI`` is not respected and associations are represented as ``rdf:resource``.  Annotations on a class with that datatype need to be set "manually" to ``xsd:anyURI``.
- - annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms) have as a range user-defined datatypes which define the allowed values 
+- annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms) have as a range user-defined datatypes which define the allowed values 
 
 
 **metaproject key-value pairs needed to configure project**
