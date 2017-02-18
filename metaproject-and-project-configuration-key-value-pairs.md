@@ -1,5 +1,7 @@
 **content required to configure vocabulary/project**
-- all classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label. If none is used, display falls back to the IRI fragment.  The IRI of the label property needs to be specified in ``label_prop`` below.
+- classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label, to display in GUI widgets. If none is used, display falls back to the IRI fragment in the widgets that require a label.  The IRI of the label property needs to be specified in ``label_prop`` below.
+ -- NCIt:  add labels to rdfs:label and rdfs:comment.
+- the rdfs:range in a property will be respected in the annotation of a class.  
 
 
 **metaproject key-value pairs needed to configure project**
@@ -18,7 +20,7 @@
 - ``codegen_file`` - file keeping track of code numeric values
 - ``authenticate`` - full name of java class performing authentication, values are:
  - ``org.protege.editor.owl.server.security.DefaultLoginService``, for authentication by protege server
- - , for authentication by an LDAP server
+ - ``org.protege.editor.owl.server.security.LDAPLoginService``, for authentication by an LDAP server
 - ``ldap_dn_suffix`` - ldap distinguished name string following the username
  - ``",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV"`` in the case of NIH AD/LDAP
 - ``evshistory_file`` - file where the runtime evs_history is recorded
