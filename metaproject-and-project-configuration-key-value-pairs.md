@@ -1,11 +1,13 @@
 **content required to configure vocabulary/project**
-- all classes and properties need labels, user-defined or rdfs:label. If none is used, display falls back to the IRI fragment.
+- all classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label. If none is used, display falls back to the IRI fragment.  The IRI of the label property needs to be specified in ``label_prop`` below.
+-
 
 **metaproject key-value pairs needed to configure project**
-- ``fully_qualified_syn`` - identifies the property containing a fully qualified term; the value is the property's IRI
 - ``default`` - applied to the datatype declaration; the value is taken from the enumerated values
-- ``required`` - applied to the property declaration; the value is the boolean true
+- ``fully_qualified_syn`` - identifies the property containing a fully qualified term; the value is the property's IRI
+- ``label_prop`` - the IRI of the display property (e.g. rdfs:label, see above)
 - ``retired_concepts_root`` - the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.
+- ``required`` - applied to the property declaration; the value is the boolean true
 
 **metaproject key-value pairs needed to configure server**
 - ``ldap_dn_prefix`` - ldap distinguished name string preceeding the username
