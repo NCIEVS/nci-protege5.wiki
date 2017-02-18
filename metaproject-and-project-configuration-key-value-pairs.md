@@ -1,6 +1,6 @@
 **content required to configure vocabulary/project**
 - classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label, to display in GUI widgets. If none is used, display falls back to the IRI fragment in the widgets that require a label.  The IRI of the label property needs to be specified in ``label_prop`` below.
- -- NCIt:  add labels to rdfs:label and rdfs:comment.
+ - NCIt:  add labels to rdfs:label and rdfs:comment.
 - the rdfs:range in a property will be respected in the annotation of a class.  
 
 
