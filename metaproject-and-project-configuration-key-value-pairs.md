@@ -1,10 +1,10 @@
 **content required to configure vocabulary/project**
 - classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label, to display in GUI widgets. If none is used, display falls back to the IRI fragment in the widgets that require a label.  The IRI of the label property needs to be specified in ``label_prop`` below.
  - NCIt:  uses rdfs:label
- - NCIt:  add labels to rdfs:label and rdfs:comment.
-- the rdfs:range in an annotation property will be respected in the annotation of a class, except in the case of anyURI (bullet below).  Most every annotation property declaration is left with the rdfs:range unspecified (i.e untyped literals)
- - NCIt:  anyURI is used to denote properties used for "associations", they must be specified in the rdfs:range; however, in annotations on a class, the anyURI is not respected and associations are represented as rdf:resource.
-  - annotations with a restricted range (e.g. the term types of synonyms) have as a range user-defined datatypes which define the allowed values 
+ - NCIt:  add labels to ``rdfs:label`` and ``rdfs:comment``.
+- the ``rdfs:range`` in an annotation property will be respected in the annotation of a class, except in the case of ``xsd:anyURI`` (bullet below).  Most every annotation property declaration is left with the ``rdfs:range`` unspecified (i.e untyped literals)
+ - NCIt:  ``xsd:anyURI`` is used to denote properties used for "associations", they must be specified in the ``rdfs:range``; however, in annotations on a class, the ``xsd:anyURI`` is not respected and associations are represented as ``rdf:resource``.  Annotations on a class with that datatype need to be set "manually" to ``xsd:anyURI``.
+ - annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms) have as a range user-defined datatypes which define the allowed values 
 
 
 **metaproject key-value pairs needed to configure project**
