@@ -21,7 +21,7 @@
     - Role_Has_Range
 - annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms) have as a range user-defined datatypes which define the allowed values 
   -  
-
+- annotation property ``required`` with datatype xsd:boolean to flag annotation properties used to annotate required property values.  When "required" is asserted on the declaration, that annotation must have a value before the edit is deemed valid and Saved.  Optional properties used to annotate annotations do not need to be annotated themselves as ``required``, however, they must still be specified in the metaproject configuration so they are displayed in the GUI tables (section below).
 
 **metaproject key-value pairs needed to configure project**
 - ``default`` - applied to the datatype declaration; the value is taken from the enumerated values
