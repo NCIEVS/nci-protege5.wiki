@@ -1,6 +1,6 @@
 **content required to configure vocabulary/project**
 - all classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label. If none is used, display falls back to the IRI fragment.  The IRI of the label property needs to be specified in ``label_prop`` below.
--
+
 
 **metaproject key-value pairs needed to configure project**
 - ``default`` - applied to the datatype declaration; the value is taken from the enumerated values
