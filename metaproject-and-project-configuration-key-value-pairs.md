@@ -42,7 +42,7 @@
 | term-group | term-group-enum * |
 | term-source | term-source-enum * |
 
-* These enumerations are defined in the OWL1 version of NCIt using a configuration file. They need to be created manually in the OWL2 version after an OWL1->2 conversion.
+\* These enumerations are defined in the OWL1 version of NCIt using a configuration file. They need to be created manually in the OWL2 version after an OWL1->2 conversion.
 
 
 - annotation property ``required`` with datatype xsd:boolean to flag annotation properties used to annotate required property values.  When "required" is asserted on the declaration, that annotation must have a value before the edit is deemed valid and Saved.  Optional properties used to annotate annotations do not need to be annotated themselves as ``required``, however, they must still be specified in the metaproject configuration so they are displayed in the GUI tables (section below).
