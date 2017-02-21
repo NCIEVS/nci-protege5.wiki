@@ -22,7 +22,7 @@
 - annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms, PT, SY, AB, so on) have as a range user-defined datatypes which define the allowed values.  Although not strictly necessary, we are using a naming convention to name those datatypes using the "name" of the annotation property followed by "-enum".  The conversion from OWL1 to OWL2 can automatically generate the datatypes for most enumerated properties; it doesn't handle enumerations that were specified in the config file, e.g. def-source {NCI,FDA,CDISC,...}.  In NCIt the enumerated properties and their datatypes are:
 
 | annotation property | datatype |
-| ------- | ------- |
+           | ------- | ------- |
 | Concept_Status | Concept_Status-enum|
 |Contributing_Source|Contributing_Source-enum|
 
