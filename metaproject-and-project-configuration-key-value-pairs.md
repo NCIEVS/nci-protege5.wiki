@@ -19,8 +19,12 @@
     - Role_Has_Domain
     - Role_Has_Parent
     - Role_Has_Range
-- annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms) have as a range user-defined datatypes which define the allowed values 
-  -  
+- annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms, PT, SY, AB, so on) have as a range user-defined datatypes which define the allowed values.  Although not strictly necessary, we are using a naming convention to name those datatypes using the "name" of the annotation property followed by "-enum".  The conversion from OWL1 to OWL2 can automatically generate the datatypes for most enumerated properties; it doesn't handle enumerations that were specified in the config file, e.g. def-source {NCI,FDA,CDISC,...}.  In NCIt the enumerated properties and their datatypes are:
+  - | annotation property | datatype |
+    |---|---|
+    | Concept_Status | Concept_Status-enum|
+    |Contributing_Source|Contributing_Source-enum|
+
 - annotation property ``required`` with datatype xsd:boolean to flag annotation properties used to annotate required property values.  When "required" is asserted on the declaration, that annotation must have a value before the edit is deemed valid and Saved.  Optional properties used to annotate annotations do not need to be annotated themselves as ``required``, however, they must still be specified in the metaproject configuration so they are displayed in the GUI tables (section below).
 
 **metaproject key-value pairs needed to configure project**
