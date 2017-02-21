@@ -33,7 +33,7 @@
 | Project_Name | Project_Name-enum |
 | Publish_Value_Set | Publish_Value_Set-enum |
 | Semantic_Type | Semantic_Type-enum |
-| TVS_Location | TVS_Location-enum * |
+| TVS_Location | TVS_Location-enum  |
 | Relationship_to_Target | Relationshipt_to_Target-enum * |
 | Target_Term_Type | Target_Term_Type-enum * |
 | Target_Terminology | Target_Terminology-enum * |
@@ -43,6 +43,8 @@
 | term-source | term-source-enum * |
 
 \* These enumerations are defined in the OWL1 version of NCIt using a configuration file. They need to be created manually in the OWL2 version after an OWL1->2 conversion.
+
+The table above shows the annotation properties "by name".  Eventually in OWL2 we will use codes for the IRI fragment identifiers hence the above will change; however, we will retain the "named" datatypes shown above.
 
 
 - annotation property ``required`` with datatype xsd:boolean to flag annotation properties used to annotate required property values.  When "required" is asserted on the declaration, that annotation must have a value before the edit is deemed valid and Saved.  Optional properties used to annotate annotations do not need to be annotated themselves as ``required``, however, they must still be specified in the metaproject configuration so they are displayed in the GUI tables (section below).
