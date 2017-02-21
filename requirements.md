@@ -1,8 +1,8 @@
 ##Placeholder for existing requirements that still need to be met
 
- [[mod8 sow]] - list of tasks from SOW
+ [[mod8 sow]]
 
- [[content]] - all things relating to editing of ontologies
+ [[content]] 
 
  [[edit tab]]
 
