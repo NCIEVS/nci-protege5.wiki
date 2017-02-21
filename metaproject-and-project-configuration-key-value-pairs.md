@@ -37,7 +37,7 @@
 | def-source | def-source-enum |
 | go-source | go-source-enum |
 | term-group | term-group-enum |
-| term-source | term-source-enum
+| term-source | term-source-enum |
 </p>
 
 - annotation property ``required`` with datatype xsd:boolean to flag annotation properties used to annotate required property values.  When "required" is asserted on the declaration, that annotation must have a value before the edit is deemed valid and Saved.  Optional properties used to annotate annotations do not need to be annotated themselves as ``required``, however, they must still be specified in the metaproject configuration so they are displayed in the GUI tables (section below).
