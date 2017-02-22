@@ -2,7 +2,7 @@
 - classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label, to display in GUI widgets. If none is used, display falls back to the IRI fragment in the widgets that require a label.  The IRI of the label property needs to be specified in ``label_prop`` below.
  - NCIt:  uses rdfs:label
  - NCIt configuration:  add labels to ``rdfs:label`` and ``rdfs:comment``.
-- Most every annotation property declaration is left with the ``rdfs:range`` unspecified (i.e untyped literal).  The ``rdfs:range`` in an annotation property declaration will be respected in the annotation of a class, except in several cases, all discussed further below.  These are ``xsd:anyURI``, enumerated properties (pointing to user-defined datatypes), and special user-defined datatypes meant to support software (textArea, date-time-system, and user-system); these will be .  
+- Most every annotation property declaration is left with the ``rdfs:range`` unspecified (i.e untyped literal).  The ``rdfs:range`` in an annotation property declaration will be respected in the annotation of a class, except in several cases, all discussed further below.  These are ``xsd:anyURI``, "``-enum``" enumerated properties (pointing to user-defined datatypes), and special user-defined datatypes meant to support software: ``textArea``, ``date-time-system``, and ``user-system``.  
  - NCIt:  ``xsd:anyURI`` is used to denote properties used for "associations", they must be specified in the ``rdfs:range``; however, in annotations on a class, the ``xsd:anyURI`` is not respected and associations are represented as ``rdf:resource``.  
  - Annotations on a class with the ``anyURI`` datatype need to be set "manually" to ``xsd:anyURI``.
  - NCIt: properties with ``anyURI`` range:  
