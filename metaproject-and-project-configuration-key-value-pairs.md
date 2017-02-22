@@ -34,7 +34,7 @@
 | Publish_Value_Set | Publish_Value_Set-enum |  |
 | Semantic_Type | Semantic_Type-enum |  |
 | TVS_Location | TVS_Location-enum  |  |
-| Relationship_to_Target | Relationshipt_to_Target-enum* | {Broader Than", "Has Synonym", "Narrower Than", "Related To"} |
+| Relationship_to_Target | Relationshipt_to_Target-enum* | {"Broader Than", "Has Synonym", "Narrower Than", "Related To"} |
 | Target_Term_Type | Target_Term_Type-enum* | {"LLT", "PT", "SY"} |
 | Target_Terminology | Target_Terminology-enum* | {"GAIA", "MedDRA"} |
 | def-source | def-source-enum* | {"ACC", "BIOCARTA", "BRIDG", "CADSR", "CareLex", "CDISC", "CTEP", "CRCH", "CTCAE", "DICOM", "FDA", "GAIA", "ICD03", "KEGG", "NCI", "NCI-GLOSS", "NICHD", "SPL", "CSP2000", "CSP2003", "MMHCC", "MSH2003_2003_05_12", "MSH2001", "MSH2002_06_01"} |
