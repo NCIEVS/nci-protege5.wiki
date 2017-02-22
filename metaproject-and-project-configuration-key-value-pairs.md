@@ -34,13 +34,13 @@
 | Publish_Value_Set | Publish_Value_Set-enum |  |
 | Semantic_Type | Semantic_Type-enum |  |
 | TVS_Location | TVS_Location-enum  |  |
-| Relationship_to_Target | Relationshipt_to_Target-enum * | {Broader Than", "Has Synonym", "Narrower Than", "Related To"} |
-| Target_Term_Type | Target_Term_Type-enum * |
-| Target_Terminology | Target_Terminology-enum * |
-| def-source | def-source-enum * |
-| go-source | go-source-enum * |
-| term-group | term-group-enum * |
-| term-source | term-source-enum * |
+| Relationship_to_Target | Relationshipt_to_Target-enum* | {Broader Than", "Has Synonym", "Narrower Than", "Related To"} |
+| Target_Term_Type | Target_Term_Type-enum* | {"LLT", "PT", "SY"} |
+| Target_Terminology | Target_Terminology-enum* | {"GAIA", "MedDRA"} |
+| def-source | def-source-enum* | {"ACC", "BIOCARTA", "BRIDG", "CADSR", "CareLex", "CDISC", "CTEP", "CRCH", "CTCAE", "DICOM", "FDA", "GAIA", "ICD03", "KEGG", "NCI", "NCI-GLOSS", "NICHD", "SPL", "CSP2000", "CSP2003", "MMHCC", "MSH2003_2003_05_12", "MSH2001", "MSH2002_06_01"} |
+| go-source | go-source-enum* | {"NCI", "NCBI", "CGAP"} |
+| term-group | term-group-enum* | {"AB", "AD", "AQ", "AQS", "BR", "CA2", "CA3", "CN", "CNU", "CS", "DN", "FB", "HD", "LLT", "PT", "SN", "SY"} |
+| term-source | term-source-enum* | {"ACC", "ANSI", "BIOCARTA", "BRIDG", "CADSR", "CareLex", "CDC", "CDISC", "CRCH", "CTCAE", "CTEP", "CTRM", "DCP", "DICOM", "DTP", "FDA", "GAIA", "GENC", "HGNC", "HL7", "ICH", "JAX", "KEGG", "MTH", "MedDRA", "NCI", "NCI-GLOSS", "NICHD", "NCPDP", "PI-RADS", "PID", "SEER", "UCUM"} |
 
 \* These enumerations are defined in the OWL1 version of NCIt using a configuration file. They need to be created manually in the OWL2 version after an OWL1->2 conversion.
 
