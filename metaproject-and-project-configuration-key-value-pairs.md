@@ -22,19 +22,19 @@
 - annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms, PT, SY, AB, so on) have as a range user-defined datatypes which define the allowed values.  Although not strictly necessary, we are using a naming convention to name those datatypes using the "name" of the annotation property followed by "-enum".  The conversion from OWL1 to OWL2 can automatically generate the datatypes for most enumerated properties; it doesn't handle enumerations that were specified in the config file, e.g. def-source {NCI,FDA,CDISC,...}.  In NCIt the enumerated properties and their datatypes are:
 
 
-| annotation property | datatype |
-| ------- | ------- |
-| Concept_Status | Concept_Status-enum |
-| Contributing_Source | Contributing_Source-enum |
-| Def_Curator  | Def_Curator-enum   |
-| Extensible_List | Extensible_List-enum |
-| FDA_Table | FDA_Table-enum |
-| Neoplastic_Status | Neoplastic_Status-enum |
-| Project_Name | Project_Name-enum |
-| Publish_Value_Set | Publish_Value_Set-enum |
-| Semantic_Type | Semantic_Type-enum |
-| TVS_Location | TVS_Location-enum  |
-| Relationship_to_Target | Relationshipt_to_Target-enum * |
+| annotation property | datatype | enum values |
+| ------- | ------- | ------ |
+| Concept_Status | Concept_Status-enum |  |
+| Contributing_Source | Contributing_Source-enum |  |
+| Def_Curator  | Def_Curator-enum   |  |
+| Extensible_List | Extensible_List-enum |  |
+| FDA_Table | FDA_Table-enum |  |
+| Neoplastic_Status | Neoplastic_Status-enum |  |
+| Project_Name | Project_Name-enum |  |
+| Publish_Value_Set | Publish_Value_Set-enum |  |
+| Semantic_Type | Semantic_Type-enum |  |
+| TVS_Location | TVS_Location-enum  |  |
+| Relationship_to_Target | Relationshipt_to_Target-enum * | {Broader Than", "Has Synonym", "Narrower Than", "Related To"} |
 | Target_Term_Type | Target_Term_Type-enum * |
 | Target_Terminology | Target_Terminology-enum * |
 | def-source | def-source-enum * |
