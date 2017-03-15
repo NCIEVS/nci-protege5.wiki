@@ -1,4 +1,5 @@
-##**Content required to configure vocabulary/project**
+## **Content required to configure vocabulary/project**
+
 - classes and properties need labels, user-defined (e.g. Preferred_Name) or rdfs:label, to display in GUI widgets. If none is used, display falls back to the IRI fragment in the widgets that require a label.  The IRI of the label property needs to be specified in ``label_prop`` below.
  - NCIt:  uses rdfs:label
  - NCIt configuration:  add labels to ``rdfs:label`` and ``rdfs:comment``.
@@ -49,7 +50,8 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 
 - annotation property ``required`` with datatype xsd:boolean to flag annotation properties used to annotate required property values.  The property IRI doesn't need to be "required", but whatever the IRI, it needs to be entered in the metaproject as the value of the key "required" (i.e. two things the key in the metaproject, and the property name - here both use the term "required").  When "required" is asserted on the declaration, that annotation must have a value before the edit is deemed valid and Saved.  Optional properties used to annotate annotations do not need to be annotated themselves as ``required``, however, they must still be specified in the metaproject configuration so they are displayed in the GUI tables (section below).
 
-##**Metaproject key-value pairs needed to configure project**
+
+## **Metaproject key-value pairs needed to configure project**
 
 | key | value |
 | ------ | ------- |
@@ -61,7 +63,8 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
 | ``required`` | applied to the property declaration; the value is the boolean true |
 
-##**Metaproject key-value pairs needed to configure server**
+
+## **Metaproject key-value pairs needed to configure server**
 - ``ldap_dn_prefix`` - ldap distinguished name string preceeding the username
 -- ``"CN="`` in the case of the NIH AD/LDAP
 - ``codegen_delimiter`` - can be null if no delimiters are used
