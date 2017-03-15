@@ -50,8 +50,9 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 - annotation property ``required`` with datatype xsd:boolean to flag annotation properties used to annotate required property values.  The property IRI doesn't need to be "required", but whatever the IRI, it needs to be entered in the metaproject as the value of the key "required" (i.e. two things the key in the metaproject, and the property name - here both use the term "required").  When "required" is asserted on the declaration, that annotation must have a value before the edit is deemed valid and Saved.  Optional properties used to annotate annotations do not need to be annotated themselves as ``required``, however, they must still be specified in the metaproject configuration so they are displayed in the GUI tables (section below).
 
 ##**Metaproject key-value pairs needed to configure project**
+
 | key | value |
-| --- | ----- |
+| ------ | ------- |
 | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code |
 | ``complex_properties`` |     |
 | ``default`` | applied to the datatype declaration; the value is taken from the enumerated values |
