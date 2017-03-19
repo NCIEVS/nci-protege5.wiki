@@ -7,7 +7,3 @@ A place to keep notes on various project topics:
  * [[requirements]]
 
 
-Older pages not currently relevant
-
- * [[archive]]
-
