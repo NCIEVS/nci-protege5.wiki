@@ -3,3 +3,4 @@
  * [[increased granularity of access control]]
  * [[editing rules enforced by nci protege]]
  * [[editing properties]]
+ * [[batch edit formats]]
