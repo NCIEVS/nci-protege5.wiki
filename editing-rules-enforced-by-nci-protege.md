@@ -1,4 +1,4 @@
-- Rules for Editing
+## Rules for Editing
 
  - Each concept must have one and only one NCI/PT Full-Syn
  - Each concept must have one and only one Preferred_Name
