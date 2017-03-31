@@ -13,3 +13,6 @@
  [[prompt]]
 
  [[configuration]]
+
+ [[pellet]]
+
