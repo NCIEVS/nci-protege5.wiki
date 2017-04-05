@@ -14,6 +14,7 @@
  * performance improvement, lazy loading, weak pointers, caching, e.g. not to do visitor pattern
  * ability to run multiple instances side-by-side, both hitting the same vocabulary
  * tooling for support of batch loads/edits
+ * improved string searching (full strings)
 
 
 
