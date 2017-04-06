@@ -15,7 +15,8 @@
  * ability to run multiple instances side-by-side, both hitting the same vocabulary
  * tooling for support of batch loads/edits
  * improved string searching (full strings)
- * [[pellet/explanation server]] 
+ * [[pellet/explanation server]]
+ * [[content curation]] 
 
 
 
