@@ -10,6 +10,8 @@ Issues raised by modelers using system
 
  * editing complex properties in the complex operations double panels needs to be more like the edit panel, in reusing complex property dialogs and [enforcing rules](https://github.com/NCIEVS/nci-protege5/issues/238)
 
+ * enhance [copy/paste](https://github.com/NCIEVS/nci-protege5/issues/208) in dual editing pane
+
  * [revisit](https://github.com/NCIEVS/nci-protege5/issues/224) clone operation
 
  * use correct [defaults](https://github.com/NCIEVS/nci-protege5/issues/217) in property combo boxes used for searching
