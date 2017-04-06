@@ -13,3 +13,5 @@ Issues raised by modelers using system
  * [revisit](https://github.com/NCIEVS/nci-protege5/issues/224) clone operation
 
  * use correct [defaults](https://github.com/NCIEVS/nci-protege5/issues/217) in property combo boxes used for searching
+
+ * display [originating class](https://github.com/NCIEVS/nci-protege5/issues/211) of anonymous ancestors
