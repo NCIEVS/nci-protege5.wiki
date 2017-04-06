@@ -17,3 +17,5 @@ Issues raised by modelers using system
  * use correct [defaults](https://github.com/NCIEVS/nci-protege5/issues/217) in property combo boxes used for searching
 
  * display [originating class](https://github.com/NCIEVS/nci-protege5/issues/211) of anonymous ancestors
+
+ * enhancements to [[prompt]]
