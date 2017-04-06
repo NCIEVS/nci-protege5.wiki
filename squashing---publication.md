@@ -9,3 +9,5 @@ There are three issues, all relating to the client server:
  * clients need to know that the snapshot they have locally is out of date and a new one is to be downloaded.
 
  * synchronizing any changes to project ids with [pellet](https://github.com/NCIEVS/nci-protege5/issues/234)
+
+Ideally this entire process can be automated in the revision diff panel. The current download and history buttons could be replaced by a single `publish` button
