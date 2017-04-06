@@ -1,0 +1,1 @@
+[configuring server](https://github.com/NCIEVS/nci-protege5/wiki/metaproject-and-project-configuration-key-value-pairs_
