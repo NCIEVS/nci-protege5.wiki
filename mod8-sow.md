@@ -6,7 +6,7 @@
  * [[concept history consolidation]] 
  * [[ squashing / publication]]
  * O&M: tech stack, bug fixes of existing functions, and minor feature requests -- ongoing
- * rework, enhancements based additional feedback from the modelers - ongoing
+ * [[ modeler feedback]]
  * host set of plugins & certification e.g. v1 is good -- autoupdate, host our own maven repos
  * converting other P5 components (search tab, export) into plugins
  * refactor categories of tabs & access/visibility roles
