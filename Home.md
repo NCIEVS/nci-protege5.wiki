@@ -2,7 +2,7 @@
 
 A place to keep notes on various project topics:
 
- * [[offline editing]]
+ * [[operations]]
  * [[metaproject and project configuration key value pairs]]
  * [[requirements]]
 
