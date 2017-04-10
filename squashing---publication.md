@@ -16,7 +16,7 @@ Concept history is really just [[concept history consolidation]]. We'd like to k
 
 So the workflow management process would look something like:
 
- * weekly or monthly, the managers review commits in the revisions diff panel, accepting, rejecting, etc..
+ * weekly or monthly, the managers review commits in the revisions diff panel, accepting, rejecting, etc..  The current workflow involves weekly revision diff exercises, and on the monthly the baseline and history get published.
 
  * when the review is complete, the manager can `squash` the history. This will create a new binary snapshot on the server, and a new empty history file. The old snapshot and history files would be moved to an archive directory (configurable location, but a sub directory of the project.
 
