@@ -9,10 +9,3 @@ One proposed solution is:
  * archive the `EVS` history after publication, along with the change history, snapshot file, and newly generated concept history
 
  * start with a new `EVS` history file for the next round of development along with a new snapshot and new change history file.
-
-We will separate this into two processes for the managers to use separately:
-
- 1. A `squash` button on the revision diff panel that produces a new snapshot that includes previous changes, a new empty history file, and archives the old snapshot and history.
-
- 2. A `publish` button that produces a new concept history file from the `EVS` history file for this current cycle, and archives the old `EVS` history and the concept history in the same location as the snapshots.
-
