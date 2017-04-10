@@ -12,9 +12,7 @@ There are three issues, all relating to the client server:
 
 Ideally this entire process can be automated in the revision diff panel. The current download and history buttons could be replaced by a `squash` and `publish` buttons.
 
-`EVS` history and concept history are pretty much the same as [[history records]]. Concept history is a subset of `EVS` history and is produced as part of the monthly publication cycle. When processing the `EVS` history records, only the last modification to a given class is kept, the others are thrown away.
-
-We'd like to keep the cumulative `EVS` history across publication cycles, but concept history will only be produced monthly. So to keep the history processing simple during publication, it's proposed to write `EVS` history records to two files, one which is permanent and cumulative, and the other which is created newly after each publication.
+Concept history is really just [[concept history consolidation]]. We'd like to keep the cumulative `EVS` history across publication cycles, but concept history will only be produced monthly. So to keep the history processing simple during publication, it's proposed to write `EVS` history records to two files, one which is permanent and cumulative, and the other which is created newly after each publication.
 
 So the workflow management process would look something like:
 
