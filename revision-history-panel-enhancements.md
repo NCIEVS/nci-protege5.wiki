@@ -1,0 +1,1 @@
+* if the server is paused, can't commit rejects 
