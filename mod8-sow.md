@@ -17,7 +17,7 @@
  * improved string searching (full strings)
  * [[pellet/explanation server]]
  * [[content curation]] 
-
+ * firewall waiver
 
 
 
