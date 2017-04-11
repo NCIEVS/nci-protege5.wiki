@@ -8,6 +8,7 @@
  * all non-alphanumeric chars should be stripped
 
 musings 
+<pre>
 {
 full string search
 	- case insensitive
@@ -30,3 +31,4 @@ on query:
 	string should be processed in the same manner, e.g. whitespace tokenization vs "full" character 
 	tokenization (" \?!.=\\/ and so on)
 }
+</pre>
