@@ -18,6 +18,7 @@
  * [[pellet/explanation server]]
  * [[content curation]] 
  * firewall waiver
+ * [[revision history panel enhancements]]
 
 
 
