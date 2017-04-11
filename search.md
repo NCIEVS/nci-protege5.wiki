@@ -7,7 +7,8 @@
 
  * all non-alphanumeric chars should be stripped
 
-musings {
+musings 
+{
 full string search
 	- case insensitive
 	- variations:  starts with, 
