@@ -80,3 +80,37 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 - ``conhistory_file`` - file generated after baseline reconciliation (concept_history)
 - ``codegen_prefix`` - the prefix used by the vocabulary's code; can be null
 - ``autoupdate_interval`` - time interval in seconds between update calls from the client to the server
+
+
+placeholder, need to find a spot above.
+<pre>
+	required				complex			default
+go_annotation
+	go-id
+	go-evi
+	source-date
+	go-source
+
+definition/alt_def
+	definition_review_date
+	def-source							NCI
+	definition_reviewer_name
+					attribution
+
+full_syn
+	term-group						PT
+	term-source						NCI
+					source-code
+					subsource-name
+
+
+maps_to
+	relationship_to_target
+	target_term_type
+	target_code
+	target_terminology
+					comment
+
+
+</pre>
+
