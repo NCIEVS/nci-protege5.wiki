@@ -84,7 +84,7 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 
 placeholder, need to find a spot above.
 <pre>
-	required				complex			default
+	required			complex			default
 go_annotation
 	go-id
 	go-evi
@@ -93,7 +93,7 @@ go_annotation
 
 definition/alt_def
 	definition_review_date
-	def-source							NCI
+	def-source						NCI
 	definition_reviewer_name
 					attribution
 
