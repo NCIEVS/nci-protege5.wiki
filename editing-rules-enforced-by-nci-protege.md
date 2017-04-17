@@ -19,7 +19,7 @@
  - Only single spaces allowed between tokens in properties (except for DEFINITION)
  - Properties cannot include the characters :,!,? or @ (except for DEFINITION which allows ! and ?)
 
-- Retire
+## Retire
 
  - Pre-retired concepts are retired under the preretired_concepts bin
  - Pre-retire process forces dependent classes to be fixed (children retreed, incoming roles re-pointed)
@@ -29,7 +29,7 @@
  - Roles in the retiring concept converted to annotation properties called OLD_ROLE
  - Retiring concept deprecated using owl:deprecatedClass
 
-- Merge
+## Merge
 
  - Pre-merge retiring concepts are double-treed under premerged_concepts bin
  - Pre-merge identifying properties (Merge_From, Merge_To) are added to the surviving and retiring concepts
