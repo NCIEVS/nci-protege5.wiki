@@ -7,7 +7,7 @@
  * Granularity of Access Control (Def_Curator) (warnings, notices, errors)
  * Usability
  * EditTab
-  - [228](https://github.com/NCIEVS/nci-protege5/issues/228)
+   - [228](https://github.com/NCIEVS/nci-protege5/issues/228)
 
 ## Tools
  * Sparql
