@@ -4,5 +4,6 @@ A place to keep notes on various project topics:
 
  * [[operations]]
  * [[requirements]]
+ * [[v1.1 release]]
 
 
