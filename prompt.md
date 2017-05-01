@@ -2,7 +2,7 @@
 
 * if the server is paused, can't commit rejects, general weird behavior
 * change details list, conflicts list should be sorted by date
-* strings not rendered properly in changes detail panel
+* [strings not rendered properly in changes detail panel](https://github.com/NCIEVS/nci-protege5/issues/272)
 * reject/accept semantics needs to respect EditTab complex operations
 * remove accept button, nop.
 * conflicts need to be visible in lower left commits panel
