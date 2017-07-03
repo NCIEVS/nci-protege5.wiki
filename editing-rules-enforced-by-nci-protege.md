@@ -41,7 +41,7 @@
 ## Merge
 
  - copy PT/NCI from losing concept to surviving concept as a SY/NCI
-  -- doesn't cover any other source - documentation edit guidelines
+ -- doesn't cover any other source - documentation edit guidelines
  - copy all other properties, the editor needs to manually resolve
  - Pre-merge retiring concepts are double-treed under premerged_concepts bin
  - Pre-merge identifying properties (Merge_From, Merge_To) are added to the surviving and retiring concepts
