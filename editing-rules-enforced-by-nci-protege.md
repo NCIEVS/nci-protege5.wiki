@@ -37,6 +37,7 @@
  - (other OLD_ properties used temporarily to facilitate rollback, not needed in current P5 model?)
  - Retired concepts will be treed under Retired Concept Current Year
  - Retiring concept deprecated using owl:deprecatedClass
+ - Property Concept_Status with a Retired_Concept value added to the retiring concept
 
 ## Merge
 
@@ -55,6 +56,7 @@
  - (other OLD_ properties used temporarily to facilitate rollback, not needed in current P5 model?)
  - Retired concepts will be treed under Retired Concept Current Year
  - Retiring concept deprecated using owl:deprecatedClass
+ - Property Concept_Status with a Retired_Concept value added to the retiring concept
 
 ## Copy/Clone and Split
 
