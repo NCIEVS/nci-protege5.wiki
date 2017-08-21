@@ -62,6 +62,7 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) |
 | ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
 | ``required`` | applied to the property declaration; the value is the boolean true |
+| ``classifiable`` | whether the pellet server will classify this project, the value is boolean true |
 
 
 ## **Metaproject key-value pairs needed to configure server**
