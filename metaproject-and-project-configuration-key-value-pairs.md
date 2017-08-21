@@ -57,7 +57,8 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ------ | ------- |
 | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code |
 | ``complex_properties`` |     |
-| ``default`` | applied to the datatype declaration; the value is taken from the enumerated values |
+| ``default_on_create_class`` | used in datatype declaration as the default when class is created |
+| ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited |
 | ``fully_qualified_syn`` | identifies the property containing a fully qualified term; the value is the property's IRI |
 | ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) |
 | ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
