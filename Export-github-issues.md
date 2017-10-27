@@ -1,0 +1,1 @@
+This is a call, using curl, to retrieve github issues and process the json output with [jq](https://stedolan.github.io/jq/)
