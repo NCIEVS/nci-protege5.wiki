@@ -19,12 +19,14 @@
  - Only single spaces allowed in a DEFINITION unless preceeded by !, ? or .
  - No leading or trailing spaces allowed in properties
  - Only single spaces allowed between tokens in properties (except for DEFINITION)
- - No property can have special characters (below ascii 32) 
  - Each FULL_SYN must have 1 value, 1 Term Type, 1 term source, 0 or 1 source code and 0 or 1 subsource name
- - Preferred_Name/PT/label cannot contain !, ?, @. (UTF-8 hyphen, colon, period, comma, single-quote, double-quote and ampersands are permitted).
- - Properties cannot include the characters !,? or @ (except for DEFINITION which allows ! and ?)
+ - Special Characters
+   - No property can have control characters (below ascii 32) 
+   - Definition/alt_definition: in addition, disallowed characters are mapped to allowed UTF-8 chars
+   - Preferred_Name/full_syn/label cannot contain !, ?, @. (UTF-8 hyphen, colon, period, comma, single-quote, double-quote and ampersands are permitted).
+   - Properties cannot include the characters !,? or @ (except for DEFINITION which allows ! and ?)
    - The @ is also problematic because Protege considers the things following it to be a language indicator
- - {TBD, by guideline? - Properties cannot contain Greek characters and other high-bit characters}
+   - {TBD, by guideline? - Properties cannot contain Greek characters and other high-bit characters}
 
 ## Retire
 
