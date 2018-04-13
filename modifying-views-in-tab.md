@@ -1,1 +1,1 @@
-Placeholder.  Need to bring in a picture.
+![protege gui displaying the view's controls on the gui panel's frame.](https://user-images.githubusercontent.com/7783321/38755466-cc32e69a-3f33-11e8-9e44-fc1dda9d297b.png)Placeholder.  Need to bring in a picture.
