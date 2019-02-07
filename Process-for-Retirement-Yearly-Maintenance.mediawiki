@@ -5,6 +5,7 @@
 #Select Window>Tabs>Entities and find the new retired concept bin in the classes tab (will be under Retired Concept Current Year) and change its parent to Retired Concept.
 #Select Window>Tabs>EVS History and look for concepts that have been retired since the last baseline of the following year. Start Date is the day after the last baseline of the previous year and End Date is the day you are modifying last year’s retired concepts. Remove any names in the Username box and select Operation RETIRE. Then hit Execute. (See Screenshot)
 
+[[images/RetirementMaint.jpg]]
 
 Once the query is complete use the Export button at the bottom of the EVS History tab to have a document with the codes of those concepts.
 #Take the file of codes under Retired Concept Current Year and remove the rows with codes found in step 5.
