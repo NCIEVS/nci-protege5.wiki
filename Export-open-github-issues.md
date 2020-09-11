@@ -4,4 +4,4 @@ Keep having to look for this in my PC when I need it. . .
 
 `curl "https://api.github.com/repos/ncievs/nci-protege5/issues?state=open" | jq -c '.[] | {description: .body, title: .title, type: [(.labels[].name // "")], milestone: (.milestone.title // ""), status: .state, number: .number}' | sed -e 's/{\"description\"://g' -e 's/,\"title\":/\t/g' -e 's/,\"type\":\[\(.*\)\]/\t\1/g' -e 's/,\"milestone\":/\t/g' -e 's/,\"status\":/\t/g' -e 's/,\"number\":\(.*\)}/\t\1/g' | sed -e 's/\",\"/, /g' | sed -e 's/\\r\\n/\r\n/g'  -e 's/\\"/\x27/g' > git-issues-$(date +%Y%m%d-%H%M).tsv`
 
-(For readers, reads from github and outputs to a text tsv file. Strings are quoted though to allow for embedded CRs. Uses jq and various standard (installed) programs.)
+(For folks landing here, fetches open issues from github and outputs to a text tsv file. Strings are quoted though to allow for embedded CRs when importing to a spreadsheet. Uses jq and various standard programs (curl, sed).)
