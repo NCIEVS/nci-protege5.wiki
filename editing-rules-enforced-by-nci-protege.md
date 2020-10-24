@@ -21,11 +21,11 @@
  - Only single spaces allowed between tokens in properties (except for DEFINITION)
  - Each FULL_SYN must have 1 value, 1 Term Type, 1 term source, 0 or 1 source code and 0 or 1 subsource name
  - Special Characters
-   - Map all property values to allowed UTF-8 chars from map (note to self, map @ to " at "
+   - Map all property values to allowed UTF-8 chars from map (note to self, map @ to " at ")
    - No property can have control characters (below ascii 32) 
    - No property can have '!', '?', except definition/alt_definition which can have '!' and '?'. 
    - {The @ is currently problematic because Protege considers the things following it to be a language indicator}
-   - {TBD, by guideline? - Properties cannot contain Greek characters and other high-bit characters}
+   - {TBD, by guideline? - Properties should not contain Greek characters in technical terms, e.g.  alpha helix vs α-helix, they should be spelled out. Perhaps include both in different instances of the properties? The idea is that in a search, the user will stick to the characters found in the keyboard.}
 
 ## Retire
 
