@@ -54,7 +54,8 @@ Example "by name" (i.e. meaningful fragment identifiers in IRIs)
 | C456   | modify    | P56     | foo bar | P101   | NCI   | P102   | PT    | P103   | FDA   | P56    | foo baz | P101   | NCI   | P102 | PT | P103 | FDA |
 | C789   | delete    | P56     | foo baz | P101   | NCI   | P102   | PT    | P103   | FDA   |        |         |        |       |      |    |      |     |
 
-Note that for modify, one can tell where the old value ends and new begins as the property id occurs again, .eg. `P56` above.
+1. Note that for the *modify* operation, one can tell where the old value ends and new begins as the property id occurs again, .eg. ~P56~ above. The "qualifier" annotations are included to disambiguate properties that might only differ in their qualifiers, i.e. the property values are the same.
+2. We call "complex" the properties that have values which are annotated with other properties.
 
 ** Parents
 
