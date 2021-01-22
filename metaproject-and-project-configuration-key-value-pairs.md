@@ -55,33 +55,58 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 
 | key | value |
 | ------ | ------- |
+| ``classifiable`` | deprecated; whether the pellet server will classify this project, the value is boolean true |
 | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code |
 | ``complex_properties`` |     |
+| ``def_source`` |     |
+| ``default`` |     |
 | ``default_on_create_class`` | used in datatype declaration as the default when class is created |
 | ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited |
+| ``definition`` |     |
+| ``deprecated_assoc`` |     |
+| ``deprecated_child`` |     |
+| ``deprecated_concept_status`` |     |
+| ``deprecated_in_assoc`` |     |
+| ``deprecated_in_role`` |     |
+| ``deprecated_parent`` |     |
+| ``deprecated_role`` |     |
+| ``design_note`` |     |
+| ``editor_note`` |     |
 | ``fully_qualified_syn`` | identifies the property containing a fully qualified term; the value is the property's IRI |
+| ``immutable_properties`` |     |
 | ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) |
-| ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
+| ``merge_source`` |     |
+| ``merge_target`` |     |
+| ``pref_name`` |     |
+| ``premerged_root`` |     |
+| ``preretired_root`` |     |
 | ``required`` | applied to the property declaration; the value is the boolean true |
-| ``classifiable`` | whether the pellet server will classify this project, the value is boolean true |
+| ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
+| ``retired_root`` |     |
+| ``review_date`` |     |
+| ``reviewer_name`` |     |
+| ``semantic_type`` |     |
+| ``split_from`` |     |
+| ``syn_source`` |     |
+| ``syn_type`` |     |
 
 
 ## **Metaproject key-value pairs needed to configure server**
-- ``ldap_dn_prefix`` - ldap distinguished name string preceeding the username
--- ``"CN="`` in the case of the NIH AD/LDAP
-- ``codegen_delimiter`` - can be null if no delimiters are used
-- ``login_timeout_period`` - value in seconds
-- ``codegen_suffix`` - can be null if no suffixes are used
-- ``codegen_file`` - file keeping track of code numeric values
 - ``authenticate`` - full name of java class performing authentication, values are:
- - ``org.protege.editor.owl.server.security.DefaultLoginService``, for authentication by protege server
- - ``org.protege.editor.owl.server.security.LDAPLoginService``, for authentication by an LDAP server
-- ``ldap_dn_suffix`` - ldap distinguished name string following the username
- - ``",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV"`` in the case of NIH AD/LDAP
-- ``evshistory_file`` - file where the runtime evs_history is recorded
-- ``conhistory_file`` - file generated after baseline reconciliation (concept_history)
-- ``codegen_prefix`` - the prefix used by the vocabulary's code; can be null
+   - ``org.protege.editor.owl.server.security.DefaultLoginService``, for authentication by protege server
+   - ``org.protege.editor.owl.server.security.LDAPLoginService``, for authentication by an LDAP server
 - ``autoupdate_interval`` - time interval in seconds between update calls from the client to the server
+- ``codegen_delimiter`` - can be null if no delimiters are used
+- ``codegen_file`` - file keeping track of code numeric values
+- ``codegen_prefix`` - the prefix used by the vocabulary's code; can be null
+- ``codegen_suffix`` - can be null if no suffixes are used
+- ``conhistory_file`` - file generated after baseline reconciliation (concept_history)
+- ``evshistory_file`` - file where the runtime evs_history is recorded
+- ``ldap_dn_prefix`` - ldap distinguished name string preceeding the username
+   - ``"CN="`` in the case of the NIH AD/LDAP
+- ``ldap_dn_suffix`` - ldap distinguished name string following the username
+   - ``",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV"`` in the case of NIH AD/LDAP
+- ``login_timeout_period`` - value in seconds
 
 
 placeholder, need to find a spot above.
