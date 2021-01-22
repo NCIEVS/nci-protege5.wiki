@@ -20,7 +20,8 @@
     - Role_Has_Domain
     - Role_Has_Parent
     - Role_Has_Range
-- annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms, PT, SY, AB, so on) have as a range user-defined datatypes which define the allowed values.  Although not strictly necessary, we are using a naming convention to name those datatypes using the "name" of the annotation property followed by "-enum".  The conversion from OWL1 to OWL2 can automatically generate the datatypes for most enumerated properties; it doesn't handle enumerations that were specified in the config file, e.g. def-source {NCI,FDA,CDISC,...}.  In NCIt the enumerated properties and their datatypes are:
+### _Datatypes_
+Annotations with a restricted ``rdfs:range`` (e.g. the term types of synonyms, PT, SY, AB, so on) have as a range user-defined datatypes which define the allowed values.  Although not strictly necessary, we are using a naming convention to name those datatypes using the "name" of the annotation property followed by "-enum".  The conversion from OWL1 to OWL2 can automatically generate the datatypes for most enumerated properties; it doesn't handle enumerations that were specified in the config file, e.g. def-source {NCI,FDA,CDISC,...}.  In NCIt the enumerated properties and their datatypes are:
 
 
 | annotation property | datatype | enum values |
@@ -92,24 +93,23 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 
 
 ## **Metaproject key-value pairs needed to configure server**
-- ``authenticate`` - full name of java class performing authentication, values are:
-   - ``org.protege.editor.owl.server.security.DefaultLoginService``, for authentication by protege server
-   - ``org.protege.editor.owl.server.security.LDAPLoginService``, for authentication by an LDAP server
-- ``autoupdate_interval`` - time interval in seconds between update calls from the client to the server
-- ``codegen_delimiter`` - can be null if no delimiters are used
-- ``codegen_file`` - file keeping track of code numeric values
-- ``codegen_prefix`` - the prefix used by the vocabulary's code; can be null
-- ``codegen_suffix`` - can be null if no suffixes are used
-- ``conhistory_file`` - file generated after baseline reconciliation (concept_history)
-- ``evshistory_file`` - file where the runtime evs_history is recorded
-- ``ldap_dn_prefix`` - ldap distinguished name string preceeding the username
-   - ``"CN="`` in the case of the NIH AD/LDAP
-- ``ldap_dn_suffix`` - ldap distinguished name string following the username
-   - ``",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV"`` in the case of NIH AD/LDAP
-- ``login_timeout_period`` - value in seconds
 
+| key | value |
+| ------ | ------- |
+| ``authenticate`` | full name of java class performing authentication, values can be: <br> ``org.protege.editor.owl.server.security.DefaultLoginService``, for authentication by protege server <br> ``org.protege.editor.owl.server.security.LDAPLoginService``, for authentication by an LDAP server |
+| ``autoupdate_interval`` | time interval in seconds between update calls from the client to the server|
+| ``codegen_delimiter`` | can be null if no delimiters are used|
+| ``codegen_file`` | file keeping track of code numeric values|
+| ``codegen_prefix`` | the prefix used by the vocabulary's code; can be null|
+| ``codegen_suffix`` | can be null if no suffixes are used|
+| ``conhistory_file`` | file generated after baseline reconciliation (concept_history)|
+| ``evshistory_file`` | file where the runtime evs_history is recorded|
+| ``ldap_dn_prefix`` | ldap distinguished name string preceeding the username <br> ``"CN="`` in the case of the NIH AD/LDAP |
+| ``ldap_dn_suffix`` | ldap distinguished name string following the username <br> ``",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV"`` in the case of NIH AD/LDAP |
+| ``login_timeout_period`` | value in seconds |
 
-placeholder, need to find a spot above.
+<!--
+keep for now, maybe find a spot above.
 <pre>
 	required			complex			default
 go_annotation
@@ -140,4 +140,4 @@ maps_to
 
 
 </pre>
-
+-->
