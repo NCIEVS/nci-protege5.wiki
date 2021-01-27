@@ -3,7 +3,7 @@ The format of the files:
 2. Files are UTF-8 encoded (a basic ascii text file qualifies as utf-8).  Any lines with non-UTF8 characters will be discarded.
 3. Byte-order-marks (BOM) in Windows unicode/utf-8 files are not being dealt with and break the batch jobs.  In Windows, use an editor like Notepad++ to save files as UTF8 w/o a BOM.
 
-The "id" entries in the descriptions below are the fragment identifiers of the IRIs (not identified as such in IRIs), i.e. whatever follows the last ~/~ or ~#~ in the IRI.
+The "id" entries in the descriptions below are the fragment identifiers of the IRIs, i.e. whatever follows the last ~/~ or ~#~ in the IRI.
 
 
 ** Class load
