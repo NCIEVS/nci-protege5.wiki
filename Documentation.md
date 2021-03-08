@@ -16,6 +16,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 - Editing simple properties
   - enums, text, URIs
 - Class expressions
+  - copy / paste in the [Description](https://github.com/NCIEVS/nci-protege5/issues/189) subtab
 - Complex operations
   - retirement
   - merge
