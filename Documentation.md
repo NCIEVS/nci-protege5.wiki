@@ -32,7 +32,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 - reportwriter
 - sparql 
 	
-#### other panels or tabs
+#### Other panels or tabs
 - property IRIs
 		
 #### [Workflow management](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#workflow-management-1)
