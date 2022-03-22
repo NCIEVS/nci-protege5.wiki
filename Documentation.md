@@ -87,3 +87,5 @@ The class can now be deleted
 
 
 The class will no longer exist in the terminology.  If you examine the editing history in the EVS History tab, you will find the Delete record as well as the Retire record.
+
+[[/images/DeleteOperation-5.png|Editing history records showing the Retire and the Delete actions]]
