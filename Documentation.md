@@ -40,6 +40,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 - annotation & object property creation/editing
 - datatype creation/editing
 - class retirement
+  - class deletion
 - class merge
 - conflicts & baseline reconciliation & squashing
 - history publication
