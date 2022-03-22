@@ -35,7 +35,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 #### other panels or tabs
 - property IRIs
 		
-#### Workflow management
+#### [Workflow management](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#workflow-management-1)
 - root node class creation
 - annotation & object property creation/editing
 - datatype creation/editing
