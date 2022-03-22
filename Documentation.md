@@ -76,6 +76,8 @@ To delete a class, first retire it:
 - Click on the Retire button.  
 - The class will be re-treed under the current active retirement superclass; Click on Save.
 
+[[/images/DeleteOperation-2.png|The tree location showing the class to be retired]]
+
 The class can now be deleted
 - Highlight it in the tree widget, and click on the delete icon (a crossed circle) above the tree widget
 
