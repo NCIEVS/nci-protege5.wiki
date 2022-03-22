@@ -74,11 +74,16 @@ To delete a class, first retire it:
 [[/images/DeleteOperation-1.png|The Retire subtab after populating it with the class to be retired]] 
 
 - Click on the Retire button.  
-- The class will be re-treed under the current active retirement superclass; Click on Save.
+- The class will be re-treed under the current active retirement superclass
 
 [[/images/DeleteOperation-2.png|The tree location showing the class to be retired]]
 
+- Click on the Save button
+
 The class can now be deleted
 - Highlight it in the tree widget, and click on the delete icon (a crossed circle) above the tree widget
+
+[[/images/DeleteOperation-3.png|The retreed class in its retirement location; the Delete icon is the crossed circle above the tree]]
+
 
 The class will no longer exist in the terminology.  If you examine the editing history in the EVS History tab, you will find the Delete record as well as the Retire record.
