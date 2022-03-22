@@ -68,7 +68,7 @@ To delete a class, first retire it:
 - Follow the steps for a regular class retirement, either
    - drag the class from the tree widget to the Retire subtab of the NCI Edit Tab,
    - or right click on the class in the tree and select "Retire selected class . . ."
-- The [Retire subtab after populating it with the class to be retired](http://github.com/ncievs/nci-protege5.wiki/images/DeleteOperation-1.png) will be populated.  If there are dependencies on the class, they will be referenced in the bottom panel of this subtab. 
+- The Retire subtab [[/images/DeleteOperation-1.png|The Retire subtab after populating it with the class to be retired]] will be populated.  If there are dependencies on the class, they will be referenced in the bottom panel of this subtab. 
     - The references (e.g. roles, subclass statements, other class expressions) in the dependent classes need to be fixed with appropriate replacements before the class can be retired.
 - Click on the Retire button.  
 - The class will be re-treed under the current active retirement superclass; Click on Save.
