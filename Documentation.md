@@ -34,6 +34,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 	
 #### Other panels or tabs
 - Property IRIs
+- Read Only
 		
 #### [Workflow management](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#workflow-management-1)
 - Root node class creation
