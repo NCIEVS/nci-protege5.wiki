@@ -1,6 +1,6 @@
 Evolving documentation.  Main page with outline for topics, eventually to become the table of contents with links
 
-#### Project Administration
+## Project Administration
 - Server administration tab
 - Server configuration
 - Users, roles, operations, access, projects
