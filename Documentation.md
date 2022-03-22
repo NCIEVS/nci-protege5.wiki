@@ -47,15 +47,15 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 
 
 		
-## Workflow management
+# Workflow management
 
 The operations in this section can only be done by a user with the "Workflow Manager" role, either because we want to restrict the number of people that can execute the operation, e.g. create root nodes, or because an action needs to be approved independently of the user initiating the action, e.g. retirement.
 
-### Class Retirement
+## Class Retirement
 
 This operation is initiated by an editor, a workflow modeler.  To complete it, it needs to be approved a workflow manager.
 
-### Class deletion
+## Class deletion
 
 The NCI Edit Tab supports deleting classes under limited circumstances.  If you wish to delete a class regardless, you will need to delete it in Protege's Entities tab; the edit history record would be incomplete though.
 
