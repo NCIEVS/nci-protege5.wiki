@@ -18,32 +18,32 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 - Class expressions
   - copy / paste in the [Description](https://github.com/NCIEVS/nci-protege5/issues/189) subtab
 - Complex operations
-  - retirement
-  - merge
-  - split
-  - copy
-- batch load
-- batch editing
+  - Retirement
+  - Merge
+  - Split
+  - Copy
+- Batch load
+- Batch editing
 - Classification
 - Lucene search
 	
 #### Reporting
 - Lucene
-- reportwriter
-- sparql 
+- Reportwriter
+- SPARQL 
 	
 #### Other panels or tabs
-- property IRIs
+- Property IRIs
 		
 #### [Workflow management](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#workflow-management-1)
-- root node class creation
-- annotation & object property creation/editing
-- datatype creation/editing
-- [class retirement](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#class-retirement)
-  - [class deletion](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#class-deletion)
-- class merge
-- conflicts & baseline reconciliation & squashing
-- history publication
+- Root node class creation
+- Annotation & object property creation/editing
+- Datatype creation/editing
+- [Class retirement](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#class-retirement)
+  - [Class deletion](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#class-deletion)
+- Class merge
+- Conflicts & baseline reconciliation & squashing
+- History publication
 
 
 		
