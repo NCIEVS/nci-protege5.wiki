@@ -40,7 +40,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 - annotation & object property creation/editing
 - datatype creation/editing
 - [class retirement](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#class-retirement)
-  - class deletion
+  - [class deletion](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#class-deletion)
 - class merge
 - conflicts & baseline reconciliation & squashing
 - history publication
