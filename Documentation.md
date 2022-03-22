@@ -1,6 +1,6 @@
 Evolving documentation.  Main page with outline for topics, eventually to become the table of contents with links
 
-## Project Administration
+#### Project Administration
 - Server administration tab
 - Server configuration
 - Users, roles, operations, access, projects
@@ -47,3 +47,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 
 
 		
+## Workflow management
+
+The operations in this section can only be done by a user with the "Workflow Manager" role, either because we want to restrict the number of people that can execute the operation, e.g. create root nodes, or because an action needs to be approved independently of the user initiating the action, e.g. retirement.
+
