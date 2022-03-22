@@ -39,7 +39,7 @@ Evolving documentation.  Main page with outline for topics, eventually to become
 - root node class creation
 - annotation & object property creation/editing
 - datatype creation/editing
-- class retirement
+- [class retirement](https://github.com/NCIEVS/nci-protege5/wiki/Documentation#class-retirement)
   - class deletion
 - class merge
 - conflicts & baseline reconciliation & squashing
