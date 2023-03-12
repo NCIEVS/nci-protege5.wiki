@@ -54,31 +54,31 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 
 ## **Metaproject key-value pairs needed to configure project**
 
-| key | value |
-| ------ | ------- |
+| key | value | required |
+| ------ | ------- | -------  |
 | ``classifiable`` | deprecated; whether the pellet server will classify this project, the value is boolean true |
 | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code |
-| ``complex_properties`` |     |
+| ``complex_properties`` | collection of IRIs of qualified properties |
 | ``def_source`` |     |
 | ``default`` |     |
 | ``default_on_create_class`` | used in datatype declaration as the default when class is created |
 | ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited |
 | ``definition`` |     |
-| ``deprecated_assoc`` |     |
-| ``deprecated_child`` |     |
-| ``deprecated_concept_status`` |     |
-| ``deprecated_in_assoc`` |     |
-| ``deprecated_in_role`` |     |
-| ``deprecated_parent`` |     |
-| ``deprecated_role`` |     |
-| ``design_note`` |     |
-| ``editor_note`` |     |
-| ``fully_qualified_syn`` | identifies the property containing a fully qualified term; the value is the property's IRI |
-| ``immutable_properties`` |     |
+| ``deprecated_assoc`` |     | retirement |
+| ``deprecated_child`` |     | retirement |
+| ``deprecated_concept_status`` |     | retirement |
+| ``deprecated_in_assoc`` |     | retirement |
+| ``deprecated_in_role`` |     | retirement |
+| ``deprecated_parent`` |     | retirement |
+| ``deprecated_role`` |     | retirement |
+| ``design_note`` |     |  retirement and merge |
+| ``editor_note`` |     |  retirement and merge |
+| ``fully_qualified_syn`` | identifies the property containing a fully qualified term; the value is the property's IRI | business rule |
+| ``immutable_properties`` | IRI of properties that can't be edited on a merge, copy, or split    |
 | ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) |
-| ``merge_source`` |     |
-| ``merge_target`` |     |
-| ``pref_name`` |     |
+| ``merge_source`` | IRI of property holding the IRI of the first class in a merge - the surviving class |
+| ``merge_target`` | IRI of property holding the IRI of the second class in a merge - the retired class |
+| ``pref_name`` | IRI of property denoting the preferred term of the class  | business rule |
 | ``premerged_root`` |     |
 | ``preretired_root`` |     |
 | ``required`` | applied to the property declaration; the value is the boolean true |
@@ -94,19 +94,19 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 
 ## **Metaproject key-value pairs needed to configure server**
 
-| key | value |
-| ------ | ------- |
+| key | value | comment |
+| ------ | ------- | ----- |
 | ``authenticate`` | full name of java class performing authentication, values can be: <br> ``org.protege.editor.owl.server.security.DefaultLoginService``, for authentication by protege server <br> ``org.protege.editor.owl.server.security.LDAPLoginService``, for authentication by an LDAP server |
-| ``autoupdate_interval`` | time interval in seconds between update calls from the client to the server|
-| ``codegen_delimiter`` | can be null if no delimiters are used|
-| ``codegen_file`` | file keeping track of code numeric values|
-| ``codegen_prefix`` | the prefix used by the vocabulary's code; can be null|
-| ``codegen_suffix`` | can be null if no suffixes are used|
+| ``autoupdate_interval`` | time interval in milliseconds between update calls from the client to the server|
+| ``codegen_delimiter`` | can be null if no delimiters are used | global, can be overriden if specified on the project |
+| ``codegen_file`` | file keeping track of code numeric values |
+| ``codegen_prefix`` | the prefix used by the vocabulary's code; can be null | global, can be overriden if specified on the project |
+| ``codegen_suffix`` | can be null if no suffixes are used | global, can be overriden if specified on the project |
 | ``conhistory_file`` | file generated after baseline reconciliation (concept_history)|
 | ``evshistory_file`` | file where the runtime evs_history is recorded|
 | ``ldap_dn_prefix`` | ldap distinguished name string preceeding the username <br> ``"CN="`` in the case of the NIH AD/LDAP |
 | ``ldap_dn_suffix`` | ldap distinguished name string following the username <br> ``",OU\u003dUsers,OU\u003dNCI,OU\u003dNIH,OU\u003dAD,DC\u003dNih,DC\u003dGOV"`` in the case of NIH AD/LDAP |
-| ``login_timeout_period`` | value in seconds |
+| ``login_timeout_period`` | value in milliseconds |
 
 <!--
 keep for now, maybe find a spot above.
