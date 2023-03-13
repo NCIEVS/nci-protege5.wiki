@@ -74,7 +74,7 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``design_note`` |     |  retirement and merge |
 | ``editor_note`` |     |  retirement and merge |
 | ``fully_qualified_syn`` | identifies the property containing a fully qualified term; the value is the property's IRI | business rule |
-| ``immutable_properties`` | IRI of properties that can't be edited on a merge, copy, or split    |
+| ``immutable_properties`` | IRI of properties that can't be modified on a merge, copy, or split. At the very least, the value of the ```code_prop``` key should be immutable    |
 | ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) |
 | ``merge_source`` | IRI of property holding the IRI of the first class in a merge - the surviving class |
 | ``merge_target`` | IRI of property holding the IRI of the second class in a merge - the retired class |
