@@ -54,7 +54,7 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 
 ## **Metaproject key-value pairs needed to configure project**
 
-| key | value | required |
+| key | value | required for |
 | ------ | ------- | -------  |
 | ``classifiable`` | deprecated; whether the pellet server will classify this project, the value is boolean true |
 | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code |
