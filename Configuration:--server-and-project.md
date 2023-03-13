@@ -79,17 +79,17 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``merge_source`` | IRI of property holding the IRI of the first class in a merge - the surviving class |
 | ``merge_target`` | IRI of property holding the IRI of the second class in a merge - the retired class |
 | ``pref_name`` | IRI of property denoting the preferred term of the class  | business rule |
-| ``premerged_root`` |     |
-| ``preretired_root`` |     |
+| ``premerged_root`` |     | merge |
+| ``preretired_root`` |     | retirement |
 | ``required`` | applied to the property declaration; the value is the boolean true |
 | ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
-| ``retired_root`` |     |
+| ``retired_root`` |     | retirement |
 | ``review_date`` |     |
 | ``reviewer_name`` |     |
 | ``semantic_type`` |     |
-| ``split_from`` |     |
-| ``syn_source`` |     |
-| ``syn_type`` |     |
+| ``split_from`` |     | split |
+| ``syn_source`` |     | business rule |
+| ``syn_type`` |     | business rule |
 
 
 ## **Metaproject key-value pairs needed to configure server**
