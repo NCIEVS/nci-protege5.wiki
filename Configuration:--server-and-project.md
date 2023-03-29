@@ -59,8 +59,8 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``classifiable`` | deprecated; whether the pellet server will classify this project, the value is boolean true | NA |
 | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code | edit panel |
 | ``complex_properties`` | collection of IRIs of qualified properties | complex properties |
-| ``def_source`` |     |
-| ``default`` |     |
+| ``def_source`` | used in business rule to check source is NCI | edit panel |
+| ``default`` | legacy property used as fallback| edit panel and property editing     |
 | ``default_on_create_class`` | used in datatype declaration as the default when class is created |
 | ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited |
 | ``definition`` |     |
