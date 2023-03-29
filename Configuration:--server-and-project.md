@@ -63,7 +63,7 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``default`` | legacy property used as fallback| edit panel and property editing     |
 | ``default_on_create_class`` | used in datatype declaration as the default when class is created |
 | ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited |
-| ``definition`` |     |
+| ``definition`` |property used for NCI definition sync rule| business rules     |
 | ``deprecated_assoc`` |     | retirement |
 | ``deprecated_child`` |     | retirement |
 | ``deprecated_concept_status`` |     | retirement |
