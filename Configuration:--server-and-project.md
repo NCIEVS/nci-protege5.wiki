@@ -57,7 +57,7 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | key | value | required for |
 | ------ | ------- | -------  |
 | ``classifiable`` | deprecated; whether the pellet server will classify this project, the value is boolean true | NA |
-    | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code | edit panel
+    | ``code_prop`` | the IRI of the annotation property to use for the source's identifier/code | edit panel |
     | ``complex_properties`` | collection of IRIs of qualified properties | complex properties |
 | ``def_source`` |     |
 | ``default`` |     |
