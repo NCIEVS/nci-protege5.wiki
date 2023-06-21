@@ -69,7 +69,7 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``deprecated_concept_status`` |continas two items, a property to use to annotate a deprecated class, and the value for that property     | retirement and merge |
 | ``deprecated_in_assoc`` | property used to reference that pointed into the retired class through some propery     | retirement |
 | ``deprecated_in_role`` | property used to reference classes pointing in to retired class through some role     | retirement |
-| ``deprecated_parent`` |property used to reference parent class of retired class     | retirement |
+| ``deprecated_parent`` |property used to reference parent class of retired class     | retirement and merge |
 | ``deprecated_role`` |property used to reference classes pointed to by retired class through some role     | retirement |
 | ``design_note`` |property used to capture date of retirement and notes of interest     |  retirement and merge |
 | ``editor_note`` |property used to capture date, modeler name, and notes of interest     |  retirement and merge |
