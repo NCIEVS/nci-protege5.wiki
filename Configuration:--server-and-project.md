@@ -61,8 +61,8 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``complex_properties`` | collection of IRIs of qualified properties | complex properties |
 | ``def_source`` | used in business rule to check source is NCI | edit panel |
 | ``default`` | legacy property used as fallback| edit panel and property editing     |
-| ``default_on_create_class`` | used in datatype declaration as the default when class is created |
-| ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited |
+| ``default_on_create_class`` | used in datatype declaration as the default when class is created |edit panel and batch edit |
+| ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited | edit panel and batch edit |
 | ``definition`` |property used for NCI definition sync rule| business rules     |
 | ``deprecated_assoc`` |property used to reference properties pointing to other classes that are deleted     | retirement |
 | ``deprecated_child`` | property used to referenced child classes of retired class     | retirement |
@@ -81,8 +81,8 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``pref_name`` | IRI of property denoting the preferred term of the class  | business rule |
 | ``premerged_root`` |root class under which to tree class after merging by modeler that has not yet been approved by manager     | merge |
 | ``preretired_root`` |root class under which to tree class after retiring by modeler that has not yet been approved by manager     | retirement |
-| ``required`` | applied to the property declaration; the value is the boolean true |
-| ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
+| ``required`` | applied to the property declaration; the value is the boolean true |edit panel |
+| ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.| navigator |
 | ``retired_root`` | retired root for current year, under `retired_concepts_root`     | retirement |
 | ``review_date`` |used for `DEFINITION` and other complex properties     | edit panel |
 | ``reviewer_name`` |name of modeler editing `DEFINITION`     | edit panel |
