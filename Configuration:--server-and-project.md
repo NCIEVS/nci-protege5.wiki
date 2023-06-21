@@ -75,21 +75,21 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``editor_note`` |     |  retirement and merge |
 | ``fully_qualified_syn`` | identifies the property containing a fully qualified term; the value is the property's IRI | business rule |
 | ``immutable_properties`` | IRI of properties that can't be modified on a merge, copy, or split. At the very least, the value of the ```code_prop``` key should be immutable    | edit panel |
-| ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) |
-| ``merge_source`` | IRI of property holding the IRI of the first class in a merge - the surviving class |
-| ``merge_target`` | IRI of property holding the IRI of the second class in a merge - the retired class |
+| ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) | edit panel |
+| ``merge_source`` | IRI of property holding the IRI of the first class in a merge - the surviving class | merge |
+| ``merge_target`` | IRI of property holding the IRI of the second class in a merge - the retired class | merge |
 | ``pref_name`` | IRI of property denoting the preferred term of the class  | business rule |
 | ``premerged_root`` |     | merge |
 | ``preretired_root`` |     | retirement |
 | ``required`` | applied to the property declaration; the value is the boolean true |
 | ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
-| ``retired_root`` |     | retirement |
-| ``review_date`` |     |
-| ``reviewer_name`` |     |
-| ``semantic_type`` |     |
-| ``split_from`` |     | split |
-| ``syn_source`` |     | business rule |
-| ``syn_type`` |     | business rule |
+| ``retired_root`` | retired root for current year, under `retired_concepts_root`     | retirement |
+| ``review_date`` |used for `DEFINITION` and other complex properties     | edit panel |
+| ``reviewer_name`` |name of modeler editing `DEFINITION`     | edit panel |
+| ``semantic_type`` |type associates with class, once specified it is inherited     | edit panel |
+| ``split_from`` |annotation property on source class used for a split     | split |
+| ``syn_source`` |qualifier on full_syn     | business rule |
+| ``syn_type`` | qualifier on full_syn    | business rule |
 
 
 ## **Metaproject key-value pairs needed to configure server**
