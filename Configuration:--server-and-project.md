@@ -64,23 +64,23 @@ The table above shows the annotation properties "by name".  Eventually in OWL2 w
 | ``default_on_create_class`` | used in datatype declaration as the default when class is created |
 | ``default_on_edit_class`` | used in datatype declaration as the default when class is being edited |
 | ``definition`` |property used for NCI definition sync rule| business rules     |
-| ``deprecated_assoc`` |     | retirement |
-| ``deprecated_child`` |     | retirement |
-| ``deprecated_concept_status`` |     | retirement |
-| ``deprecated_in_assoc`` |     | retirement |
-| ``deprecated_in_role`` |     | retirement |
-| ``deprecated_parent`` |     | retirement |
-| ``deprecated_role`` |     | retirement |
-| ``design_note`` |     |  retirement and merge |
-| ``editor_note`` |     |  retirement and merge |
+| ``deprecated_assoc`` |property used to reference properties pointing to other classes that are deleted     | retirement |
+| ``deprecated_child`` | property used to referenced child classes of retired class     | retirement |
+| ``deprecated_concept_status`` |continas two items, a property to use to annotate a deprecated class, and the value for that property     | retirement and merge |
+| ``deprecated_in_assoc`` | property used to reference that pointed into the retired class through some propery     | retirement |
+| ``deprecated_in_role`` | property used to reference classes pointing in to retired class through some role     | retirement |
+| ``deprecated_parent`` |property used to reference parent class of retired class     | retirement |
+| ``deprecated_role`` |property used to reference classes pointed to by retired class through some role     | retirement |
+| ``design_note`` |property used to capture date of retirement and notes of interest     |  retirement and merge |
+| ``editor_note`` |property used to capture date, modeler name, and notes of interest     |  retirement and merge |
 | ``fully_qualified_syn`` | identifies the property containing a fully qualified term; the value is the property's IRI | business rule |
 | ``immutable_properties`` | IRI of properties that can't be modified on a merge, copy, or split. At the very least, the value of the ```code_prop``` key should be immutable    | edit panel |
 | ``label_prop`` | the IRI of the display property (e.g. rdfs:label, see above) | edit panel |
 | ``merge_source`` | IRI of property holding the IRI of the first class in a merge - the surviving class | merge |
 | ``merge_target`` | IRI of property holding the IRI of the second class in a merge - the retired class | merge |
 | ``pref_name`` | IRI of property denoting the preferred term of the class  | business rule |
-| ``premerged_root`` |     | merge |
-| ``preretired_root`` |     | retirement |
+| ``premerged_root`` |root class under which to tree class after merging by modeler that has not yet been approved by manager     | merge |
+| ``preretired_root`` |root class under which to tree class after retiring by modeler that has not yet been approved by manager     | retirement |
 | ``required`` | applied to the property declaration; the value is the boolean true |
 | ``retired_concepts_root`` | the root concept of the retirement bin branch, if it's not the same as the retirement bin, e.g. Retired_Concepts vs Retired_Concepts_Current_Year.|
 | ``retired_root`` | retired root for current year, under `retired_concepts_root`     | retirement |
