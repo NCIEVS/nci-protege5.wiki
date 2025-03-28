@@ -20,12 +20,20 @@ Another secondary but important long term goal is make the internal components m
 
 ## Introduction
 
-The purpose of this next phase of work is a major refactoring of the protege components and the plugins in use by NCI in order to make the application a thinner client that does not keep the entire ontology in memory. This is motivated by the size of NCI Thesaurus, which is now over 3.5 million axioms or so. Protege was designed to edit and manage multiple ontologies at the same time. At NCI, we have only one, a very large one, and generally might manage others but these are treated as separate project. We only ever edit one at a time.
+The purpose of this next phase of work is a major refactoring of the protege components and the plugins in use by NCI in order to make the application a thinner client that does not keep the entire ontology in memory. This is motivated by the size of NCI Thesaurus, which is now over 3.5 million axioms or so. Protege was designed to edit and manage multiple ontologies at the same time. At NCI, we have only one, a very large one, and generally might manage others but these are treated as separate projects. We only ever edit one at a time.
 Protege was also designed with a powerful and flexible plugin facility, which allows the development of features that extend the core ontology editing funtions.
 
 All of these plugins and the protege components make use of the OWL API, and it's this component that will need to change to move away from an in memory model. We begin with an overview of the overall architecture, and how NCI makes use of it today. We'll then enumerate the many components in the system, specifying how they will change to support the new model.
 
 ## Overview
+
+Though Protege is intended for standalone ontology editing, at NCI we've developed a client/server plugin that enables a concurrent editing environment. Multiple modelers can edit the same ontology and the protege server maintains a linear version order.
+
+When users login to the server, they are authenticated with the protege server. The protege server also authenticates them using NCI's LDAP servers. They are presented with a list of projects they can edit. This list is dependent on which user logs in and the permissions they've been assigned. A project maps to an ontology. A separate admin tool is used to build projects, beginning with and OWL file as input. The ontology is loaded as OWL into memory and serialized to a binary blob that is stored on the protege server. This binary provides the base so-called snapshot that all the modelers work with. The first time a modeler opens a project, this snapshot is loaded from the server onto the client, and edits on it can begin. As changes are made they are sent as changesets to the server, which enforces a linear order to the versions. Ecah client periodically polls the server to see if there are other changes to fetch. If so they need to be fetched locally before new changes can be committed. This doesn't prevent all the conflicts as the semantics of the description logic might create others. Peridocially a user with manager privileges will use a *revision history* plugin tab to eview the lists od changes and either accept or reject them.
+
+Atfer the changes are reviewed and accepted, a process called squash takes the changesets, adds them to the basline ontology and a new snapshot is created. Checksums are used on the client machines to determine if a server snapshot was updated, at login time, and if necessary the new snapshot is fetched.
+
+The configuration information created hen a new project is made is used to configure the various plugins in the client. So when a project is loaded the way the plugins work may changed based on the user. For example, modelers can retire classes or merge them, but they are then retreed in the *pre-retire* or *pre-merge* branches. This is so that they can be reviewed by managers, who will them retree them as *retired*. Managers are also allowed to use certain tabs in edit mode, whereas normal modelers can only use certain tabs in read-only mode. So a project represents both an ontology as well as a set of roles and privileges that different users will have on the project.
 
 ## Protege core
 
