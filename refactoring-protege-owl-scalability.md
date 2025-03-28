@@ -35,6 +35,10 @@ Atfer the changes are reviewed and accepted, a process called squash takes the c
 
 The configuration information created hen a new project is made is used to configure the various plugins in the client. So when a project is loaded the way the plugins work may changed based on the user. For example, modelers can retire classes or merge them, but they are then retreed in the *pre-retire* or *pre-merge* branches. This is so that they can be reviewed by managers, who will them retree them as *retired*. Managers are also allowed to use certain tabs in edit mode, whereas normal modelers can only use certain tabs in read-only mode. So a project represents both an ontology as well as a set of roles and privileges that different users will have on the project.
 
+So when a user logs in and loads a project, the snapshot of the ontology is loaded into memory and then the changesets from the server are loaded. The main idea in this new work will be to get rid of the snapshot entirely, only loading arts of the ontology as needed from a database, which sits on the server behind the protege server. As edits are committed and changesets written on the server, it will also edit the database. The database we chose is Virtuoso, an RDF triple store. This fits best as OWL itself, as a language, is encoded in RDF triples. However [as note][2], there are a number of issues with the OWL API, mainly it's size. OWL emcompasses OWL-Lite, OWL-DL, and OWL-Full and in Thesaurus we only make use of a small subset of OWL-DL.
+
+In the subsequent sections we detail the various protege components and plugins and at a high level the changes that will be needed.
+
 ## Protege core
 
 ## Protege OWL
