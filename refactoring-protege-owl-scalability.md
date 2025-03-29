@@ -37,7 +37,7 @@ Atfer the changes are reviewed and accepted, a process called squash takes the c
 
 The configuration information created when a new project is made is used to configure the various plugins in the client. So when a project is loaded the way the plugins work may change based on the user. For example, modelers can retire classes or merge them, but they are then retreed in the *pre-retire* or *pre-merge* branches. This is so that they can be reviewed by managers, who will them retree them as *retired*. Managers are also allowed to use certain tabs in edit mode, whereas normal modelers can only use certain tabs in read-only mode. So a project represents both an ontology as well as a set of roles and privileges that different users will have on the project.
 
-So when a user logs in and loads a project, the snapshot of the ontology is loaded into memory and then the changesets from the server are loaded. The main idea in this new work will be to get rid of the snapshot entirely, only loading parts of the ontology as needed from a database, which sits on the server behind the protege server. As edits are committed and changesets written on the server, it will also edit the database. The database we chose is Virtuoso, an RDF triple store. This fits best as OWL itself, as a language, is encoded in RDF triples. However [as note][2], there are a number of issues with the OWL API, mainly it's size. OWL emcompasses OWL-Lite, OWL-DL, and OWL-Full and in Thesaurus we only make use of a small subset of OWL-DL.
+So when a user logs in and loads a project, the snapshot of the ontology is loaded into memory and then the changesets from the server are loaded. The main idea in this new work will be to get rid of the snapshot entirely, only loading parts of the ontology as needed from a database, which sits on the server behind the protege server. As edits are committed and changesets written on the server, it will also edit the database. The database we chose is Virtuoso, an RDF triple store. This fits best as OWL itself, as a language, is encoded in RDF triples. However [as noted][2], there are a number of issues with the OWL API, mainly it's size. OWL emcompasses OWL-Lite, OWL-DL, and OWL-Full and in Thesaurus we only make use of a small subset of OWL-DL.
 
 ### EditTab
 
@@ -52,6 +52,8 @@ So when a user logs in and loads a project, the snapshot of the ontology is load
 ### Curator
 
 ## Proposed Work
+
+A change in the software this large requires a two-pronged approach, one bottoms up and the other top down. We will first build some prototypes that exercise the new internal components, validating that they can support all the use cases in a performant way. We'll then refactor the protege components and plugins from the top down to make use of these new components. Though we will abandon the OWL API we shoudl be able to reuse many of the objects from it as they both are in use by the plugins and they already have methods to construct them from RDF triples as well as methods to serialize to RDF.
 
 ### Protege core
 
