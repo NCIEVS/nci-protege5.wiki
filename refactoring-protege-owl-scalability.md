@@ -3,7 +3,7 @@
 
 ## Executive Summary
 
-The next phase of the [2024/2025][1] work involves major changes to the protege software NCI is using to maintain NCI Thesaurus. This work essentially will move away from haing the entire ontology in memory on the clients, using a database running behind the protege server. The protege server today provides the concurrent editing control that enables the recording of changesets, maintains various histories of edits, and provides snapshots of the ontology for clients to load on their local machines.
+The next phase of the [2024/2025][1] work involves major changes to the protege software, NCI is using to maintain NCI Thesaurus. This work essentially will move away from having the entire ontology in memory on the clients, using a database running behind the protege server. The protege server today provides the concurrent editing control that enables the recording of changesets, maintains various histories of edits, and provides snapshots of the ontology for clients to load on their local machines.
 
 The main goal of this work is to make the client much thinner by using a centralized database for the ontology and only fetching data as needed to support the editing workflows the modelers perform. The protege server will continue to act as a third middle tier that will coordinate between the modelers and capture histories for downstream processing.
 
@@ -27,35 +27,38 @@ All of these plugins and the protege components make use of the OWL API, and it'
 
 ## Overview
 
-Though Protege is intended for standalone ontology editing, at NCI we've developed a client/server plugin that enables a concurrent editing environment. Multiple modelers can edit the same ontology and the protege server maintains a linear version order.
+Though Protege is intended for standalone ontology editing, at NCI we've developed a client/server plugin that enables a concurrent editing environment. Multiple modelers can edit the same ontology and the protege server maintains a linear version order. We've also developed several plugins that run on the client that support the complex workflows and curation process at NCI.
 
-When users login to the server, they are authenticated with the protege server. The protege server also authenticates them using NCI's LDAP servers. They are presented with a list of projects they can edit. This list is dependent on which user logs in and the permissions they've been assigned. A project maps to an ontology. A separate admin tool is used to build projects, beginning with and OWL file as input. The ontology is loaded as OWL into memory and serialized to a binary blob that is stored on the protege server. This binary provides the base so-called snapshot that all the modelers work with. The first time a modeler opens a project, this snapshot is loaded from the server onto the client, and edits on it can begin. As changes are made they are sent as changesets to the server, which enforces a linear order to the versions. Ecah client periodically polls the server to see if there are other changes to fetch. If so they need to be fetched locally before new changes can be committed. This doesn't prevent all the conflicts as the semantics of the description logic might create others. Peridocially a user with manager privileges will use a *revision history* plugin tab to eview the lists od changes and either accept or reject them.
+### Protege Server
+
+When users login to the server, they are authenticated with the protege server. The protege server also authenticates them using NCI's LDAP servers. Users are presented with a list of projects they can edit. This list is dependent on which user logs in and the permissions they've been assigned. A project represents an ontology. A separate admin tool is used to build projects, beginning with an OWL file as input. The ontology is loaded as OWL into memory and serialized to a binary blob that is stored on the protege server. This binary provides the base so-called snapshot that all the modelers work with. The first time a modeler opens a project, this snapshot is loaded from the server onto the client, and edits on it can begin. As changes are made they are sent as changesets to the server, which enforces a linear order on the versions. Each client periodically polls the server to see if there are other changes to fetch. If so they need to be fetched locally before new changes can be committed. This doesn't prevent all the conflicts as the semantics of the description logic might create others. Peridocially a user with manager privileges will use a *revision history* plugin tab to eview the lists od changes and either accept or reject them.
 
 Atfer the changes are reviewed and accepted, a process called squash takes the changesets, adds them to the basline ontology and a new snapshot is created. Checksums are used on the client machines to determine if a server snapshot was updated, at login time, and if necessary the new snapshot is fetched.
 
-The configuration information created hen a new project is made is used to configure the various plugins in the client. So when a project is loaded the way the plugins work may changed based on the user. For example, modelers can retire classes or merge them, but they are then retreed in the *pre-retire* or *pre-merge* branches. This is so that they can be reviewed by managers, who will them retree them as *retired*. Managers are also allowed to use certain tabs in edit mode, whereas normal modelers can only use certain tabs in read-only mode. So a project represents both an ontology as well as a set of roles and privileges that different users will have on the project.
+The configuration information created when a new project is made is used to configure the various plugins in the client. So when a project is loaded the way the plugins work may change based on the user. For example, modelers can retire classes or merge them, but they are then retreed in the *pre-retire* or *pre-merge* branches. This is so that they can be reviewed by managers, who will them retree them as *retired*. Managers are also allowed to use certain tabs in edit mode, whereas normal modelers can only use certain tabs in read-only mode. So a project represents both an ontology as well as a set of roles and privileges that different users will have on the project.
 
-So when a user logs in and loads a project, the snapshot of the ontology is loaded into memory and then the changesets from the server are loaded. The main idea in this new work will be to get rid of the snapshot entirely, only loading arts of the ontology as needed from a database, which sits on the server behind the protege server. As edits are committed and changesets written on the server, it will also edit the database. The database we chose is Virtuoso, an RDF triple store. This fits best as OWL itself, as a language, is encoded in RDF triples. However [as note][2], there are a number of issues with the OWL API, mainly it's size. OWL emcompasses OWL-Lite, OWL-DL, and OWL-Full and in Thesaurus we only make use of a small subset of OWL-DL.
+So when a user logs in and loads a project, the snapshot of the ontology is loaded into memory and then the changesets from the server are loaded. The main idea in this new work will be to get rid of the snapshot entirely, only loading parts of the ontology as needed from a database, which sits on the server behind the protege server. As edits are committed and changesets written on the server, it will also edit the database. The database we chose is Virtuoso, an RDF triple store. This fits best as OWL itself, as a language, is encoded in RDF triples. However [as note][2], there are a number of issues with the OWL API, mainly it's size. OWL emcompasses OWL-Lite, OWL-DL, and OWL-Full and in Thesaurus we only make use of a small subset of OWL-DL.
 
-In the subsequent sections we detail the various protege components and plugins and at a high level the changes that will be needed.
+### EditTab
 
-## Protege core
+### Lucene Query
 
-## Protege OWL
+### EVS History
 
-## Client/Server
+### Revision History
 
-## EditTab
+### Sparql Query
 
-## Lucene Query
+### Curator
 
-## EVS History
+## Proposed Work
 
-## Revision History
+### Protege core
 
-## Sparql Query
+### Protege OWL
 
-## Curator
+### Client/Server
+
  
  ----
 [1]: https://github.com/NCIEVS/nci-protege5/wiki/2024-2025-roadmap
