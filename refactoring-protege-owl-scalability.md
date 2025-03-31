@@ -41,6 +41,14 @@ So when a user logs in and loads a project, the snapshot of the ontology is load
 
 ### EditTab
 
+This plugin is the chief workhorse for editing thesaurus. As the user navigates the taxonomy using the tree widget, the selected classes are loaded into edit tab. It has tabs for editing the tables of complext properties, .ie. properties that have properties on them, called qualifiers. These tables are build dynamically from the project configuration. Another tab displays for editing all the other simple single valued properties, excluding some that are designated as read-only.
+
+EditTab was contains a tab for more complex edits involving to classes. These include splits. merges, cloning, and a generic dual editing panel. Probably the most complicated workflow process are retirements. When a class is selected for retiring it's dependencies are first presented to the user for repair. These include the subclasses for the class as well as the classes that point to the retired class thru role relationships. These all need to be repaired and/or retargeted. After this is complete the class can be retired, or in the case of a regular modeler, pre-retired until a manager reviews the work.
+
+In addition to these complex editing processes, EditTab also supports a report writer tab for generating reports, and a batch loading and editing tool that takes inputs in the form of files containing new classes or modifications, and performs all the operations in a batch processing mode.
+
+Because it does so much, EditTab is the plugin with the largest contact with the underlying protege-owl component and the OWL API. It makes use of the client/server plugin also.
+
 ### Lucene Query
 
 ### EVS History
@@ -57,9 +65,11 @@ A change in the software this large requires a two-pronged approach, one bottoms
 
 ### Protege core
 
-### Protege OWL
+The core foundation so far appears to be the component requiring the least amount of change. It's responsible for the bas framework, the notion of a workflow tab and the plugin architecture. It also manages the connection dialogs, file input and output, and persistence of user preferences and layouts of the UI. NCI controls which tabs and views are usable or are read-only using the login and configuration. We've made changes to core in order to support this. As part of this refactoring we will make these changes more generic and permanent.
 
-### Client/Server
+### Protege OWL and Client/Server
+
+These are the components that require the most rework. The client/server plugin is currently part of the protege-owl repository. This components contains numerous UI widgets, vies, and panels, all of which make use of a protege-owl model layer that itself sits on top of the OWL API. However the separation of concerns is not at clean as it ought to be, which makes reworking it more delicate. This is the main reason why we propose working from the bottom up as well as the top down. The essential approach will be to build a new client/server and protege-owl model based on direct use of the RDF triple store. Reading will go directly to the database and writing will be passed thru the protege server tier, in order to capture changesets, and EVS history.
 
  
  ----
