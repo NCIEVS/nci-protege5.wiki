@@ -12,6 +12,7 @@
  - The last superclass of a concept cannot be deleted
  - A concept cannot be its own parent
  - Cannot create a restriction pointed at a retired, pre-retired, or pre-merged class
+ - Cannot add a retired class as a parent
  - If concept has Def_Curator property present, only authorized users can create, modify or delete the DEFINITION
  - If concept has Def_Curator property present, only authorized users can modify or delete the Def_Curator
  - Def_Curators must exist in a configuration file. No "dummy" Def_Curators
